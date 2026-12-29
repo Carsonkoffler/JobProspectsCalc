@@ -1,0 +1,868 @@
+{
+  "source": {
+    "name": "U.S. Bureau of Labor Statistics, Employment Projections - Table 1.2 Occupational projections, 2025-35, and worker characteristics, 2025",
+    "url": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm",
+    "tableLastModified": "2026-08-27",
+    "fieldNotes": {
+      "employment": "2025 employment, persons (BLS reports thousands)",
+      "projectedGrowth": "Percent change in employment, 2025-35",
+      "annualOpenings": "Average annual occupational openings 2025-35, persons (growth plus separations)",
+      "medianSalary": "Median annual wage 2025, dollars; null where BLS does not publish it"
+    }
+  },
+  "sectors": [
+    {
+      "id": "healthcare-clinical",
+      "name": "Healthcare: Clinical & Professional",
+      "associatedIndustry": "Healthcare and Social Assistance (NAICS 62)",
+      "occupations": [
+        {
+          "label": "Physician",
+          "soc": "29-1210",
+          "match": "exact",
+          "note": "All physician specialties combined"
+        },
+        {
+          "label": "Surgeon",
+          "soc": "29-1240",
+          "match": "exact",
+          "note": "All surgeon specialties combined"
+        },
+        {
+          "label": "Dentist",
+          "soc": "29-1021",
+          "match": "closest",
+          "note": "General dentists only"
+        },
+        {
+          "label": "Registered Nurse",
+          "soc": "29-1141",
+          "match": "exact"
+        },
+        {
+          "label": "Nurse Practitioner",
+          "soc": "29-1171",
+          "match": "exact"
+        },
+        {
+          "label": "Physician Assistant",
+          "soc": "29-1071",
+          "match": "exact"
+        },
+        {
+          "label": "Physical Therapist",
+          "soc": "29-1123",
+          "match": "exact"
+        },
+        {
+          "label": "Pharmacist",
+          "soc": "29-1051",
+          "match": "exact"
+        },
+        {
+          "label": "Medical and Health Services Manager",
+          "soc": "11-9111",
+          "match": "exact"
+        }
+      ]
+    },
+    {
+      "id": "healthcare-support",
+      "name": "Healthcare: Support & Community Services",
+      "associatedIndustry": "Healthcare and Social Assistance (NAICS 62)",
+      "occupations": [
+        {
+          "label": "Social Worker",
+          "soc": "21-1020",
+          "match": "exact",
+          "note": "All social worker types combined"
+        },
+        {
+          "label": "Mental Health Counselor",
+          "soc": "21-1018",
+          "match": "shared",
+          "note": "BLS combines mental health, substance abuse, and behavioral disorder counselors"
+        },
+        {
+          "label": "Substance Abuse Counselor",
+          "soc": "21-1018",
+          "match": "shared",
+          "note": "BLS combines mental health, substance abuse, and behavioral disorder counselors"
+        },
+        {
+          "label": "Medical Assistant",
+          "soc": "31-9092",
+          "match": "exact"
+        },
+        {
+          "label": "Dental Hygienist",
+          "soc": "29-1292",
+          "match": "exact"
+        },
+        {
+          "label": "Home Health and Personal Care Aide",
+          "soc": "31-1120",
+          "match": "exact"
+        },
+        {
+          "label": "Community Health Worker",
+          "soc": "21-1094",
+          "match": "exact"
+        }
+      ]
+    },
+    {
+      "id": "arts-media",
+      "name": "Arts, Media & Entertainment",
+      "associatedIndustry": "Arts, Entertainment, and Recreation (NAICS 71); Information (NAICS 51); selected Professional Services occupations (NAICS 54)",
+      "occupations": [
+        {
+          "label": "Graphic Designer",
+          "soc": "27-1024",
+          "match": "exact"
+        },
+        {
+          "label": "Web and Digital Interface Designer (UX/UI)",
+          "soc": "15-1255",
+          "match": "exact"
+        },
+        {
+          "label": "Actor",
+          "soc": "27-2011",
+          "match": "exact",
+          "note": "Median wage not published by BLS"
+        },
+        {
+          "label": "Musician",
+          "soc": "27-2042",
+          "match": "closest",
+          "note": "BLS line is Musicians and singers; median wage not published"
+        },
+        {
+          "label": "Journalist",
+          "soc": "27-3023",
+          "match": "exact",
+          "note": "BLS line is News analysts, reporters, and journalists"
+        },
+        {
+          "label": "Writer or Author",
+          "soc": "27-3043",
+          "match": "exact"
+        },
+        {
+          "label": "Film and Video Editor",
+          "soc": "27-4032",
+          "match": "exact"
+        },
+        {
+          "label": "Producer or Director",
+          "soc": "27-2012",
+          "match": "exact"
+        },
+        {
+          "label": "Photographer",
+          "soc": "27-4021",
+          "match": "exact"
+        },
+        {
+          "label": "Public Relations Specialist",
+          "soc": "27-3031",
+          "match": "exact"
+        },
+        {
+          "label": "Athlete or Sports Competitor",
+          "soc": "27-2021",
+          "match": "exact"
+        },
+        {
+          "label": "Athletic Trainer",
+          "soc": "29-9091",
+          "match": "exact"
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "name": "Education & Training",
+      "associatedIndustry": "Educational Services (NAICS 61)",
+      "occupations": [
+        {
+          "label": "Elementary School Teacher",
+          "soc": "25-2021",
+          "match": "exact"
+        },
+        {
+          "label": "Middle School Teacher",
+          "soc": "25-2022",
+          "match": "exact"
+        },
+        {
+          "label": "High School Teacher",
+          "soc": "25-2031",
+          "match": "exact",
+          "note": "BLS line is Secondary school teachers"
+        },
+        {
+          "label": "College Professor",
+          "soc": "25-1000",
+          "match": "shared",
+          "note": "BLS does not separate professors from instructors"
+        },
+        {
+          "label": "Postsecondary Instructor",
+          "soc": "25-1000",
+          "match": "shared",
+          "note": "BLS does not separate professors from instructors"
+        },
+        {
+          "label": "School Counselor",
+          "soc": "21-1012",
+          "match": "shared",
+          "note": "BLS line is Educational, guidance, and career counselors and advisors"
+        },
+        {
+          "label": "Academic Advisor",
+          "soc": "21-1012",
+          "match": "shared",
+          "note": "BLS line is Educational, guidance, and career counselors and advisors"
+        },
+        {
+          "label": "Teaching Assistant",
+          "soc": "25-9045",
+          "match": "closest",
+          "note": "Non-postsecondary teaching assistants; postsecondary TAs are 25-9044"
+        },
+        {
+          "label": "Special Education Teacher",
+          "soc": "25-2050",
+          "match": "exact",
+          "note": "All special education levels combined"
+        },
+        {
+          "label": "School Principal or Education Administrator",
+          "soc": "11-9032",
+          "match": "closest",
+          "note": "K-12 administrators; postsecondary administrators are 11-9033"
+        }
+      ]
+    },
+    {
+      "id": "professional-scientific",
+      "name": "Professional, Scientific & Technical Services",
+      "associatedIndustry": "Professional, Scientific, and Technical Services (NAICS 54)",
+      "occupations": [
+        {
+          "label": "Management Consultant",
+          "soc": "13-1111",
+          "match": "shared",
+          "note": "BLS line is Management analysts"
+        },
+        {
+          "label": "Management Analyst",
+          "soc": "13-1111",
+          "match": "exact"
+        },
+        {
+          "label": "Lawyer",
+          "soc": "23-1011",
+          "match": "exact"
+        },
+        {
+          "label": "Market Research Analyst",
+          "soc": "13-1161",
+          "match": "exact",
+          "note": "BLS line is Market research analysts and marketing specialists"
+        },
+        {
+          "label": "Biological or Life Scientist",
+          "soc": "19-1020",
+          "match": "closest",
+          "note": "Biological scientists group; life scientists overall are 19-1000"
+        },
+        {
+          "label": "Medical Scientist",
+          "soc": "19-1042",
+          "match": "closest",
+          "note": "Medical scientists excluding epidemiologists"
+        },
+        {
+          "label": "Physical Scientist",
+          "soc": "19-2000",
+          "match": "exact",
+          "note": "All physical scientists combined"
+        },
+        {
+          "label": "Environmental Scientist",
+          "soc": "19-2041",
+          "match": "exact"
+        },
+        {
+          "label": "Civil Engineer",
+          "soc": "17-2051",
+          "match": "exact"
+        },
+        {
+          "label": "Mechanical Engineer",
+          "soc": "17-2141",
+          "match": "exact"
+        },
+        {
+          "label": "Research Psychologist",
+          "soc": "19-3039",
+          "match": "closest",
+          "note": "No separate BLS line; Psychologists, all other is the closest match"
+        }
+      ]
+    },
+    {
+      "id": "finance-insurance",
+      "name": "Finance & Insurance",
+      "associatedIndustry": "Finance and Insurance (NAICS 52)",
+      "occupations": [
+        {
+          "label": "Financial Analyst",
+          "soc": "13-2051",
+          "match": "exact",
+          "note": "BLS line is Financial and investment analysts"
+        },
+        {
+          "label": "Investment Banker",
+          "soc": "13-2051",
+          "match": "closest",
+          "note": "No separate BLS line for investment bankers"
+        },
+        {
+          "label": "Securities or Financial Services Sales Agent",
+          "soc": "41-3031",
+          "match": "exact",
+          "note": "BLS line is Securities, commodities, and financial services sales agents"
+        },
+        {
+          "label": "Accountant",
+          "soc": "13-2011",
+          "match": "exact",
+          "note": "BLS combines accountants and auditors"
+        },
+        {
+          "label": "Auditor",
+          "soc": "13-2011",
+          "match": "shared",
+          "note": "BLS combines accountants and auditors"
+        },
+        {
+          "label": "Personal Financial Advisor",
+          "soc": "13-2052",
+          "match": "exact"
+        },
+        {
+          "label": "Loan Officer",
+          "soc": "13-2072",
+          "match": "exact"
+        },
+        {
+          "label": "Insurance Claims Adjuster",
+          "soc": "13-1031",
+          "match": "exact",
+          "note": "BLS line is Claims adjusters, examiners, and investigators"
+        },
+        {
+          "label": "Actuary",
+          "soc": "15-2011",
+          "match": "exact"
+        }
+      ]
+    },
+    {
+      "id": "government",
+      "name": "Government & Public Administration",
+      "associatedIndustry": null,
+      "occupations": [
+        {
+          "label": "Policy Analyst",
+          "soc": "19-3094",
+          "match": "closest",
+          "note": "No separate BLS line; Political scientists is the closest SOC home for policy analysts (small occupation; alternative is 19-3099)"
+        },
+        {
+          "label": "Budget Analyst",
+          "soc": "13-2031",
+          "match": "exact"
+        },
+        {
+          "label": "Urban and Regional Planner",
+          "soc": "19-3051",
+          "match": "exact"
+        },
+        {
+          "label": "Government Program Specialist",
+          "soc": "13-1199",
+          "match": "closest",
+          "note": "No separate BLS line; Business operations specialists, all other is the closest match"
+        },
+        {
+          "label": "Police Officer",
+          "soc": "33-3051",
+          "match": "exact",
+          "note": "BLS line is Police and sheriff's patrol officers"
+        },
+        {
+          "label": "Firefighter",
+          "soc": "33-2011",
+          "match": "exact"
+        },
+        {
+          "label": "Correctional Officer",
+          "soc": "33-3012",
+          "match": "exact",
+          "note": "BLS line is Correctional officers and jailers"
+        },
+        {
+          "label": "Emergency Management Director",
+          "soc": "11-9161",
+          "match": "exact"
+        }
+      ]
+    },
+    {
+      "id": "retail",
+      "name": "Retail & E-Commerce",
+      "associatedIndustry": "Retail Trade (NAICS 44-45)",
+      "occupations": [
+        {
+          "label": "Retail Store Manager",
+          "soc": "41-1011",
+          "match": "closest",
+          "note": "BLS line is First-line supervisors of retail sales workers"
+        },
+        {
+          "label": "Retail Salesperson",
+          "soc": "41-2031",
+          "match": "exact"
+        },
+        {
+          "label": "Cashier",
+          "soc": "41-2011",
+          "match": "exact"
+        },
+        {
+          "label": "Retail Buyer",
+          "soc": "13-1020",
+          "match": "closest",
+          "note": "BLS line is Buyers and purchasing agents (all industries)"
+        },
+        {
+          "label": "Merchandise Display Designer",
+          "soc": "27-1026",
+          "match": "closest",
+          "note": "BLS line is Merchandise displayers and window trimmers"
+        },
+        {
+          "label": "E-Commerce Specialist",
+          "soc": "13-1161",
+          "match": "closest",
+          "note": "No separate BLS line; Market research analysts and marketing specialists is the closest match"
+        },
+        {
+          "label": "Stocker and Order Filler",
+          "soc": "53-7065",
+          "match": "exact"
+        },
+        {
+          "label": "Customer Service Representative",
+          "soc": "43-4051",
+          "match": "exact"
+        }
+      ]
+    },
+    {
+      "id": "hospitality",
+      "name": "Hospitality & Food Services",
+      "associatedIndustry": "Accommodation and Food Services (NAICS 72)",
+      "occupations": [
+        {
+          "label": "Hotel or Lodging Manager",
+          "soc": "11-9081",
+          "match": "exact",
+          "note": "BLS line is Lodging managers"
+        },
+        {
+          "label": "Food Service Manager",
+          "soc": "11-9051",
+          "match": "exact"
+        },
+        {
+          "label": "Event Planner",
+          "soc": "13-1121",
+          "match": "exact",
+          "note": "BLS line is Meeting, convention, and event planners"
+        },
+        {
+          "label": "Restaurant Cook",
+          "soc": "35-2014",
+          "match": "exact",
+          "note": "BLS line is Cooks, restaurant"
+        },
+        {
+          "label": "Restaurant Server",
+          "soc": "35-3031",
+          "match": "exact",
+          "note": "BLS line is Waiters and waitresses"
+        },
+        {
+          "label": "Bartender",
+          "soc": "35-3011",
+          "match": "exact"
+        },
+        {
+          "label": "Fast Food or Counter Worker",
+          "soc": "35-3023",
+          "match": "exact"
+        },
+        {
+          "label": "Barista",
+          "soc": "35-3023",
+          "match": "closest",
+          "note": "BLS counts baristas within Fast food and counter workers"
+        }
+      ]
+    },
+    {
+      "id": "manufacturing",
+      "name": "Manufacturing & Production",
+      "associatedIndustry": "Manufacturing (NAICS 31-33)",
+      "occupations": [
+        {
+          "label": "Mechanical Engineer",
+          "soc": "17-2141",
+          "match": "exact"
+        },
+        {
+          "label": "Industrial Engineer",
+          "soc": "17-2112",
+          "match": "exact"
+        },
+        {
+          "label": "Production Manager",
+          "soc": "11-3051",
+          "match": "exact",
+          "note": "BLS line is Industrial production managers"
+        },
+        {
+          "label": "Production Supervisor",
+          "soc": "51-1011",
+          "match": "exact",
+          "note": "BLS line is First-line supervisors of production and operating workers"
+        },
+        {
+          "label": "Industrial Machinery Mechanic",
+          "soc": "49-9041",
+          "match": "exact"
+        },
+        {
+          "label": "Quality Control Inspector",
+          "soc": "51-9061",
+          "match": "exact",
+          "note": "BLS line is Inspectors, testers, sorters, samplers, and weighers"
+        },
+        {
+          "label": "Assembler or Fabricator",
+          "soc": "51-2090",
+          "match": "exact",
+          "note": "BLS line is Miscellaneous assemblers and fabricators"
+        },
+        {
+          "label": "Manufacturing Technician",
+          "soc": "17-3026",
+          "match": "closest",
+          "note": "No separate BLS line; Industrial engineering technologists and technicians is the closest match"
+        }
+      ]
+    },
+    {
+      "id": "construction",
+      "name": "Construction & Skilled Trades",
+      "associatedIndustry": "Construction (NAICS 23)",
+      "occupations": [
+        {
+          "label": "Construction Manager",
+          "soc": "11-9021",
+          "match": "exact"
+        },
+        {
+          "label": "Civil Engineer",
+          "soc": "17-2051",
+          "match": "exact"
+        },
+        {
+          "label": "Architect",
+          "soc": "17-1011",
+          "match": "exact",
+          "note": "Architects, except landscape and naval"
+        },
+        {
+          "label": "Electrician",
+          "soc": "47-2111",
+          "match": "exact"
+        },
+        {
+          "label": "Plumber",
+          "soc": "47-2152",
+          "match": "exact",
+          "note": "BLS line is Plumbers, pipefitters, and steamfitters"
+        },
+        {
+          "label": "Carpenter",
+          "soc": "47-2031",
+          "match": "exact"
+        },
+        {
+          "label": "Construction Laborer",
+          "soc": "47-2061",
+          "match": "exact"
+        },
+        {
+          "label": "HVAC Technician",
+          "soc": "49-9021",
+          "match": "exact",
+          "note": "BLS line is Heating, air conditioning, and refrigeration mechanics and installers"
+        },
+        {
+          "label": "Surveyor",
+          "soc": "17-1022",
+          "match": "exact"
+        }
+      ]
+    },
+    {
+      "id": "transportation",
+      "name": "Transportation & Logistics",
+      "associatedIndustry": "Transportation and Warehousing (NAICS 48-49)",
+      "occupations": [
+        {
+          "label": "Supply Chain Manager",
+          "soc": "11-3071",
+          "match": "closest",
+          "note": "Transportation, storage, and distribution managers includes supply chain managers"
+        },
+        {
+          "label": "Logistician",
+          "soc": "13-1081",
+          "match": "exact"
+        },
+        {
+          "label": "Commercial Pilot",
+          "soc": "53-2012",
+          "match": "exact",
+          "note": "Excludes airline pilots (53-2011)"
+        },
+        {
+          "label": "Flight Attendant",
+          "soc": "53-2031",
+          "match": "exact"
+        },
+        {
+          "label": "Heavy and Tractor-Trailer Truck Driver",
+          "soc": "53-3032",
+          "match": "exact"
+        },
+        {
+          "label": "Delivery Truck Driver",
+          "soc": "53-3033",
+          "match": "closest",
+          "note": "BLS line is Light truck drivers; delivery driver/sales workers are 53-3031"
+        },
+        {
+          "label": "Warehouse Worker",
+          "soc": "53-7065",
+          "match": "closest",
+          "note": "Stockers and order fillers; hand laborers and material movers are 53-7062"
+        },
+        {
+          "label": "Freight and Material Mover",
+          "soc": "53-7062",
+          "match": "exact",
+          "note": "BLS line is Laborers and freight, stock, and material movers, hand"
+        },
+        {
+          "label": "Transportation Manager",
+          "soc": "11-3071",
+          "match": "exact",
+          "note": "BLS line is Transportation, storage, and distribution managers"
+        }
+      ]
+    },
+    {
+      "id": "administrative-support",
+      "name": "Administrative & Support Services",
+      "associatedIndustry": "Administrative and Support Services (NAICS 56)",
+      "occupations": [
+        {
+          "label": "Human Resources Specialist",
+          "soc": "13-1071",
+          "match": "exact"
+        },
+        {
+          "label": "Administrative Assistant",
+          "soc": "43-6014",
+          "match": "exact",
+          "note": "BLS line is Secretaries and administrative assistants, except legal, medical, and executive"
+        },
+        {
+          "label": "Executive Assistant",
+          "soc": "43-6011",
+          "match": "exact",
+          "note": "BLS line is Executive secretaries and executive administrative assistants"
+        },
+        {
+          "label": "Customer Service Representative",
+          "soc": "43-4051",
+          "match": "exact"
+        },
+        {
+          "label": "Security Guard",
+          "soc": "33-9032",
+          "match": "exact"
+        },
+        {
+          "label": "Janitor or Custodian",
+          "soc": "37-2011",
+          "match": "exact",
+          "note": "BLS line is Janitors and cleaners, except maids and housekeeping cleaners"
+        },
+        {
+          "label": "Landscaper or Groundskeeper",
+          "soc": "37-3011",
+          "match": "exact",
+          "note": "BLS line is Landscaping and groundskeeping workers"
+        },
+        {
+          "label": "Facilities Manager",
+          "soc": "11-3013",
+          "match": "exact"
+        }
+      ]
+    },
+    {
+      "id": "it-digital",
+      "name": "Information Technology & Digital Services",
+      "associatedIndustry": "Information (NAICS 51); Computer Systems Design and Related Services (NAICS 5415); related industries",
+      "occupations": [
+        {
+          "label": "Software Developer",
+          "soc": "15-1252",
+          "match": "exact"
+        },
+        {
+          "label": "Computer Programmer",
+          "soc": "15-1251",
+          "match": "exact"
+        },
+        {
+          "label": "Web Developer",
+          "soc": "15-1254",
+          "match": "exact"
+        },
+        {
+          "label": "UX/UI Designer",
+          "soc": "15-1255",
+          "match": "exact",
+          "note": "BLS line is Web and digital interface designers"
+        },
+        {
+          "label": "Data Scientist",
+          "soc": "15-2051",
+          "match": "exact"
+        },
+        {
+          "label": "Statistician",
+          "soc": "15-2041",
+          "match": "exact"
+        },
+        {
+          "label": "Cybersecurity Analyst",
+          "soc": "15-1212",
+          "match": "exact",
+          "note": "BLS line is Information security analysts"
+        },
+        {
+          "label": "Computer Systems Analyst",
+          "soc": "15-1211",
+          "match": "exact"
+        },
+        {
+          "label": "Database Administrator",
+          "soc": "15-1242",
+          "match": "exact"
+        },
+        {
+          "label": "IT Support Specialist",
+          "soc": "15-1232",
+          "match": "closest",
+          "note": "BLS line is Computer user support specialists; network support specialists are 15-1231"
+        },
+        {
+          "label": "Network Administrator",
+          "soc": "15-1244",
+          "match": "exact",
+          "note": "BLS line is Network and computer systems administrators"
+        }
+      ]
+    },
+    {
+      "id": "business-management-hr",
+      "name": "Business, Management & Human Resources",
+      "associatedIndustry": "Management of Companies and Enterprises (NAICS 55), plus relevant occupations across NAICS 54 and 56",
+      "occupations": [
+        {
+          "label": "Business Analyst",
+          "soc": "13-1111",
+          "match": "closest",
+          "note": "BLS places most business analysts under Management analysts"
+        },
+        {
+          "label": "Project Manager",
+          "soc": "13-1082",
+          "match": "closest",
+          "note": "BLS line is Project management specialists"
+        },
+        {
+          "label": "Operations Manager",
+          "soc": "11-1021",
+          "match": "shared",
+          "note": "BLS line is General and operations managers"
+        },
+        {
+          "label": "Marketing Manager",
+          "soc": "11-2021",
+          "match": "exact"
+        },
+        {
+          "label": "Human Resources Manager",
+          "soc": "11-3121",
+          "match": "exact"
+        },
+        {
+          "label": "General and Operations Manager",
+          "soc": "11-1021",
+          "match": "exact"
+        },
+        {
+          "label": "Training and Development Specialist",
+          "soc": "13-1151",
+          "match": "exact"
+        },
+        {
+          "label": "Purchasing Manager",
+          "soc": "11-3061",
+          "match": "exact"
+        },
+        {
+          "label": "Business Consultant",
+          "soc": "13-1111",
+          "match": "shared",
+          "note": "BLS line is Management analysts"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1678 @@
+{
+  "11-1021": {
+    "occupation": "General and operations managers",
+    "soc": "11-1021",
+    "national": {
+      "employment": 3599000,
+      "medianSalary": 105770,
+      "projectedGrowth": 5.0,
+      "annualOpenings": 285000,
+      "education": "Bachelor's degree",
+      "experience": "5 years or more",
+      "training": "None", 
+      "skillScore": 6.68
+
+    }
+  },
+  "11-2021": {
+    "occupation": "Marketing managers",
+    "soc": "11-2021",
+    "national": {
+      "employment": 421600,
+      "medianSalary": 166790,
+      "projectedGrowth": 6.9,
+      "annualOpenings": 34000,
+      "education": "Bachelor's degree",
+      "experience": "5 years or more",
+      "training": "None",
+      "skillScore": 6.15
+    }
+  },
+  "11-3013": {
+    "occupation": "Facilities managers",
+    "soc": "11-3013",
+    "national": {
+      "employment": 165900,
+      "medianSalary": 106660,
+      "projectedGrowth": 4.6,
+      "annualOpenings": 14200,
+      "education": "Bachelor's degree",
+      "experience": "Less than 5 years",
+      "training": "None", 
+      "skillScore": 6.85
+    }
+  },
+  "11-3051": {
+    "occupation": "Industrial production managers",
+    "soc": "11-3051",
+    "national": {
+      "employment": 252100,
+      "medianSalary": 126060,
+      "projectedGrowth": 2.6,
+      "annualOpenings": 17000,
+      "education": "Bachelor's degree",
+      "experience": "5 years or more",
+      "training": "None", 
+      "skillScore": 6.91
+    }
+  },
+  "11-3061": {
+    "occupation": "Purchasing managers",
+    "soc": "11-3061",
+    "national": {
+      "employment": 88300,
+      "medianSalary": 148080,
+      "projectedGrowth": 4.0,
+      "annualOpenings": 6400,
+      "education": "Bachelor's degree",
+      "experience": "5 years or more",
+      "training": "None", 
+      "skillScore": 6.42
+    }
+  },
+  "11-3071": {
+    "occupation": "Transportation, storage, and distribution managers",
+    "soc": "11-3071",
+    "national": {
+      "employment": 228100,
+      "medianSalary": 107230,
+      "projectedGrowth": 6.1,
+      "annualOpenings": 18300,
+      "education": "High school diploma or equivalent",
+      "experience": "5 years or more",
+      "training": "None",
+      "skillScore": 6.24
+    }
+  },
+  "11-3121": {
+    "occupation": "Human resources managers",
+    "soc": "11-3121",
+    "national": {
+      "employment": 224900,
+      "medianSalary": 149280,
+      "projectedGrowth": 5.5,
+      "annualOpenings": 16800,
+      "education": "Bachelor's degree",
+      "experience": "5 years or more",
+      "training": "None", 
+      "skillScore": 6.86
+    }
+  },
+  "11-9021": {
+    "occupation": "Construction managers",
+    "soc": "11-9021",
+    "national": {
+      "employment": 609100,
+      "medianSalary": 114990,
+      "projectedGrowth": 9.1,
+      "annualOpenings": 49700,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "Moderate-term on-the-job training", 
+      "skillScore": 7.49
+    }
+  },
+  "11-9032": {
+    "occupation": "Education administrators, kindergarten through secondary",
+    "soc": "11-9032",
+    "national": {
+      "employment": 343800,
+      "medianSalary": 105870,
+      "projectedGrowth": -0.3,
+      "annualOpenings": 20600,
+      "education": "Master's degree",
+      "experience": "5 years or more",
+      "training": "None",
+      "skillScore": 7.28
+    }
+  },
+  "11-9051": {
+    "occupation": "Food service managers",
+    "soc": "11-9051",
+    "national": {
+      "employment": 344300,
+      "medianSalary": 69390,
+      "projectedGrowth": 5.8,
+      "annualOpenings": 38800,
+      "education": "High school diploma or equivalent",
+      "experience": "Less than 5 years",
+      "training": "Short-term on-the-job training",
+      "skillScore": 6.25
+    }
+  },
+  "11-9081": {
+    "occupation": "Lodging managers",
+    "soc": "11-9081",
+    "national": {
+      "employment": 54800,
+      "medianSalary": 69250,
+      "projectedGrowth": 3.8,
+      "annualOpenings": 5500,
+      "education": "High school diploma or equivalent",
+      "experience": "Less than 5 years",
+      "training": "None",
+      "skillScore": 7.35
+    }
+  },
+  "11-9111": {
+    "occupation": "Medical and health services managers",
+    "soc": "11-9111",
+    "national": {
+      "employment": 640400,
+      "medianSalary": 123860,
+      "projectedGrowth": 24.2,
+      "annualOpenings": 62300,
+      "education": "Bachelor's degree",
+      "experience": "Less than 5 years",
+      "training": "None",
+      "skillScore": 7.25
+    }
+  },
+  "11-9161": {
+    "occupation": "Emergency management directors",
+    "soc": "11-9161",
+    "national": {
+      "employment": 14000,
+      "medianSalary": 93330,
+      "projectedGrowth": 3.9,
+      "annualOpenings": 1100,
+      "education": "Bachelor's degree",
+      "experience": "5 years or more",
+      "training": "None", 
+      "skillScore": 7.16
+    }
+  },
+  "13-1020": {
+    "occupation": "Buyers and purchasing agents",
+    "soc": "13-1020",
+    "national": {
+      "employment": 516100,
+      "medianSalary": 77710,
+      "projectedGrowth": 6.0,
+      "annualOpenings": 47200,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "Moderate-term on-the-job training",
+      "skillScore": 5.95
+    }
+  },
+  "13-1031": {
+    "occupation": "Claims adjusters, examiners, and investigators",
+    "soc": "13-1031",
+    "national": {
+      "employment": 376100,
+      "medianSalary": 78000,
+      "projectedGrowth": -5.5,
+      "annualOpenings": 20900,
+      "education": "High school diploma or equivalent",
+      "experience": "None",
+      "training": "Long-term on-the-job training",
+      "skillScore": 6.09
+    }
+  },
+  "13-1071": {
+    "occupation": "Human resources specialists",
+    "soc": "13-1071",
+    "national": {
+      "employment": 939700,
+      "medianSalary": 75940,
+      "projectedGrowth": 6.4,
+      "annualOpenings": 73700,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 5.38
+    }
+  },
+  "13-1081": {
+    "occupation": "Logisticians",
+    "soc": "13-1081",
+    "national": {
+      "employment": 255100,
+      "medianSalary": 82320,
+      "projectedGrowth": 17.6,
+      "annualOpenings": 26600,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "None", 
+      "skillScore": 6.09
+    }
+  },
+  "13-1082": {
+    "occupation": "Project management specialists",
+    "soc": "13-1082",
+    "national": {
+      "employment": 1094300,
+      "medianSalary": 102320,
+      "projectedGrowth": 6.7,
+      "annualOpenings": 76500,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 6.78
+    }
+  },
+  "13-1111": {
+    "occupation": "Management analysts",
+    "soc": "13-1111",
+    "national": {
+      "employment": 1077100,
+      "medianSalary": 101860,
+      "projectedGrowth": 10.1,
+      "annualOpenings": 94100,
+      "education": "Bachelor's degree",
+      "experience": "Less than 5 years",
+      "training": "None",
+      "skillScore": 6.79
+    }
+  },
+  "13-1121": {
+    "occupation": "Meeting, convention, and event planners",
+    "soc": "13-1121",
+    "national": {
+      "employment": 172100,
+      "medianSalary": 61160,
+      "projectedGrowth": 5.8,
+      "annualOpenings": 16800,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 7.02
+    }
+  },
+  "13-1151": {
+    "occupation": "Training and development specialists",
+    "soc": "13-1151",
+    "national": {
+      "employment": 472500,
+      "medianSalary": 69280,
+      "projectedGrowth": 10.8,
+      "annualOpenings": 46000,
+      "education": "Bachelor's degree",
+      "experience": "Less than 5 years",
+      "training": "None",
+      "skillScore": 5.65
+    }
+  },
+  "13-1161": {
+    "occupation": "Market research analysts and marketing specialists",
+    "soc": "13-1161",
+    "national": {
+      "employment": 952700,
+      "medianSalary": 78760,
+      "projectedGrowth": 7.0,
+      "annualOpenings": 82000,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 5.75
+    }
+  },
+  "13-1199": {
+    "occupation": "Business operations specialists, all other",
+    "soc": "13-1199",
+    "national": {
+      "employment": 1157600,
+      "medianSalary": 83050,
+      "projectedGrowth": 3.9,
+      "annualOpenings": 98700,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 6.18
+    }
+  },
+  "13-2011": {
+    "occupation": "Accountants and auditors",
+    "soc": "13-2011",
+    "national": {
+      "employment": 1595200,
+      "medianSalary": 83680,
+      "projectedGrowth": 5.0,
+      "annualOpenings": 115300,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 5.25
+    }
+  },
+  "13-2031": {
+    "occupation": "Budget analysts",
+    "soc": "13-2031",
+    "national": {
+      "employment": 50400,
+      "medianSalary": 91640,
+      "projectedGrowth": 1.9,
+      "annualOpenings": 2900,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 4.85
+    }
+  },
+  "13-2051": {
+    "occupation": "Financial and investment analysts",
+    "soc": "13-2051",
+    "national": {
+      "employment": 377200,
+      "medianSalary": 102740,
+      "projectedGrowth": 7.2,
+      "annualOpenings": 24700,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 5.55
+    }
+  },
+  "13-2052": {
+    "occupation": "Personal financial advisors",
+    "soc": "13-2052",
+    "national": {
+      "employment": 299400,
+      "medianSalary": 105070,
+      "projectedGrowth": 1.4,
+      "annualOpenings": 17100,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "Long-term on-the-job training",
+      "skillScore": 5.55
+    }
+  },
+  "13-2072": {
+    "occupation": "Loan officers",
+    "soc": "13-2072",
+    "national": {
+      "employment": 283000,
+      "medianSalary": 76690,
+      "projectedGrowth": 1.1,
+      "annualOpenings": 17100,
+      "education": "Bachelor's degree",
+      "experience": "Less than 5 years",
+      "training": "Moderate-term on-the-job training",
+      "skillScore": 4.92
+    }
+  },
+  "15-1211": {
+    "occupation": "Computer systems analysts",
+    "soc": "15-1211",
+    "national": {
+      "employment": 544400,
+      "medianSalary": 105850,
+      "projectedGrowth": 7.9,
+      "annualOpenings": 32900,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 5.35
+    }
+  },
+  "15-1212": {
+    "occupation": "Information security analysts",
+    "soc": "15-1212",
+    "national": {
+      "employment": 192900,
+      "medianSalary": 129180,
+      "projectedGrowth": 21.0,
+      "annualOpenings": 14100,
+      "education": "Bachelor's degree",
+      "experience": "Less than 5 years",
+      "training": "None",
+      "skillScore": 4.96
+    }
+  },
+  "15-1232": {
+    "occupation": "Computer user support specialists",
+    "soc": "15-1232",
+    "national": {
+      "employment": 750600,
+      "medianSalary": 61860,
+      "projectedGrowth": -3.5,
+      "annualOpenings": 39700,
+      "education": "Some college, no degree",
+      "experience": "None",
+      "training": "Moderate-term on-the-job training",
+      "skillScore": 5.86
+    }
+  },
+  "15-1242": {
+    "occupation": "Database administrators",
+    "soc": "15-1242",
+    "national": {
+      "employment": 75000,
+      "medianSalary": 104620,
+      "projectedGrowth": -0.1,
+      "annualOpenings": 3300,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 5.06
+    }
+  },
+  "15-1244": {
+    "occupation": "Network and computer systems administrators",
+    "soc": "15-1244",
+    "national": {
+      "employment": 323600,
+      "medianSalary": 99130,
+      "projectedGrowth": -4.1,
+      "annualOpenings": 13400,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 5.66
+    }
+  },
+  "15-1251": {
+    "occupation": "Computer programmers",
+    "soc": "15-1251",
+    "national": {
+      "employment": 110800,
+      "medianSalary": 100390,
+      "projectedGrowth": -7.3,
+      "annualOpenings": 4400,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "None", 
+      "skillScore": 4.97
+    }
+  },
+  "15-1252": {
+    "occupation": "Software developers",
+    "soc": "15-1252",
+    "national": {
+      "employment": 1717800,
+      "medianSalary": 135980,
+      "projectedGrowth": 10.2,
+      "annualOpenings": 95300,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 4.45
+    }
+  },
+  "15-1254": {
+    "occupation": "Web developers",
+    "soc": "15-1254",
+    "national": {
+      "employment": 87400,
+      "medianSalary": 92650,
+      "projectedGrowth": 3.8,
+      "annualOpenings": 5300,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "None", 
+      "skillScore": 4.77
+    }
+  },
+  "15-1255": {
+    "occupation": "Web and digital interface designers",
+    "soc": "15-1255",
+    "national": {
+      "employment": 132700,
+      "medianSalary": 104000,
+      "projectedGrowth": 6.0,
+      "annualOpenings": 8300,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 4.77
+    }
+  },
+  "15-2011": {
+    "occupation": "Actuaries",
+    "soc": "15-2011",
+    "national": {
+      "employment": 31200,
+      "medianSalary": 130000,
+      "projectedGrowth": 9.2,
+      "annualOpenings": 1500,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "Long-term on-the-job training",
+      "skillScore": 4.67
+    }
+  },
+  "15-2041": {
+    "occupation": "Statisticians",
+    "soc": "15-2041",
+    "national": {
+      "employment": 31300,
+      "medianSalary": 105650,
+      "projectedGrowth": 11.0,
+      "annualOpenings": 1900,
+      "education": "Master's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 5.11
+    }
+  },
+  "15-2051": {
+    "occupation": "Data scientists",
+    "soc": "15-2051",
+    "national": {
+      "employment": 275600,
+      "medianSalary": 120230,
+      "projectedGrowth": 34.6,
+      "annualOpenings": 24800,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 5.11
+    } 
+  },
+  "17-1011": {
+    "occupation": "Architects, except landscape and naval",
+    "soc": "17-1011",
+    "national": {
+      "employment": 124600,
+      "medianSalary": 99280,
+      "projectedGrowth": 4.3,
+      "annualOpenings": 6900,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "Internship/residency",
+      "skillScore": 7.10
+    }
+  },
+  "17-1022": {
+    "occupation": "Surveyors",
+    "soc": "17-1022",
+    "national": {
+      "employment": 52000,
+      "medianSalary": 75440,
+      "projectedGrowth": 5.8,
+      "annualOpenings": 3100,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "Internship/residency",
+      "skillScore": 6.75
+    }
+  },
+  "17-2051": {
+    "occupation": "Civil engineers",
+    "soc": "17-2051",
+    "national": {
+      "employment": 380600,
+      "medianSalary": 100840,
+      "projectedGrowth": 6.4,
+      "annualOpenings": 22700,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 6.08
+    }
+  },
+  "17-2112": {
+    "occupation": "Industrial engineers",
+    "soc": "17-2112",
+    "national": {
+      "employment": 365100,
+      "medianSalary": 102440,
+      "projectedGrowth": 12.4,
+      "annualOpenings": 23100,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 6.39
+    }
+  },
+  "17-2141": {
+    "occupation": "Mechanical engineers",
+    "soc": "17-2141",
+    "national": {
+      "employment": 298500,
+      "medianSalary": 104110,
+      "projectedGrowth": 11.2,
+      "annualOpenings": 17800,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 6.46
+    }
+  },
+  "17-3026": {
+    "occupation": "Industrial engineering technologists and technicians",
+    "soc": "17-3026",
+    "national": {
+      "employment": 76700,
+      "medianSalary": 66120,
+      "projectedGrowth": 3.1,
+      "annualOpenings": 6600,
+      "education": "Associate's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 5.79
+    }
+  },
+  "19-1020": {
+    "occupation": "Biological scientists",
+    "soc": "19-1029",
+    "national": {
+      "employment": 59600,
+      "medianSalary": 98920,
+      "projectedGrowth": 4.7,
+      "annualOpenings": 4300,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 7.24
+    }
+  },
+  "19-1042": {
+    "occupation": "Medical scientists, except epidemiologists",
+    "soc": "19-1042",
+    "national": {
+      "employment": 181000,
+      "medianSalary": 103410,
+      "projectedGrowth": 12.6,
+      "annualOpenings": 10500,
+      "education": "Doctoral or professional degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 6.64
+    }
+  },
+  "19-2000": {
+    "occupation": "Physical scientists",
+    "soc": "19-2000",
+    "national": {
+      "employment": 281400,
+      "medianSalary": 96290,
+      "projectedGrowth": 5.7,
+      "annualOpenings": 19700,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 6.02
+    },
+    "notes": "BLS group row for physical scientists; education is blank on this row. Bachelor's is typical for most lines; astronomers and physicists typically need a doctoral degree."
+  },
+  "19-2041": {
+    "occupation": "Environmental scientists and specialists, including health",
+    "soc": "19-2041",
+    "national": {
+      "employment": 93400,
+      "medianSalary": 82220,
+      "projectedGrowth": 6.1,
+      "annualOpenings": 7300,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 5.76
+    }
+  },
+  "19-3039": {
+    "occupation": "Psychologists, all other",
+    "soc": "19-3039",
+    "national": {
+      "employment": 60000,
+      "medianSalary": 110840,
+      "projectedGrowth": 2.3,
+      "annualOpenings": 3500,
+      "education": "Master's degree",
+      "experience": "None",
+      "training": "Internship/residency",
+      "skillScore": 5.38
+    }
+  },
+  "19-3051": {
+    "occupation": "Urban and regional planners",
+    "soc": "19-3051",
+    "national": {
+      "employment": 45800,
+      "medianSalary": 89320,
+      "projectedGrowth": 3.9,
+      "annualOpenings": 3200,
+      "education": "Master's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 6.08
+    }
+  },
+  "19-3094": {
+    "occupation": "Political scientists",
+    "soc": "19-3094",
+    "national": {
+      "employment": 6100,
+      "medianSalary": 142080,
+      "projectedGrowth": -2.0,
+      "annualOpenings": 400,
+      "education": "Master's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 4.68
+    }
+  },
+  "21-1012": {
+    "occupation": "Educational, guidance, and career counselors and advisors",
+    "soc": "21-1012",
+    "national": {
+      "employment": 389500,
+      "medianSalary": 64330,
+      "projectedGrowth": 2.9,
+      "annualOpenings": 27800,
+      "education": "Master's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 3.22
+    }
+  },
+  "21-1018": {
+    "occupation": "Substance abuse, behavioral disorder, and mental health counselors",
+    "soc": "21-1018",
+    "national": {
+      "employment": 533400,
+      "medianSalary": 59350,
+      "projectedGrowth": 18.4,
+      "annualOpenings": 50500,
+      "education": "Master's degree",
+      "experience": "None",
+      "training": "Internship/residency",
+      "skillScore": 6.19
+    }
+  },
+  "21-1020": {
+    "occupation": "Social workers",
+    "soc": "21-1020",
+    "national": {
+      "employment": 816100,
+      "medianSalary": 61780,
+      "projectedGrowth": 6.2,
+      "annualOpenings": 69100,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 6.15
+    },
+    "notes": "BLS group row for all social workers; education is blank on this row. Child, family, and school social workers (the largest group) need a Bachelor's; healthcare and mental health social workers typically need a Master's."
+  },
+  "21-1094": {
+    "occupation": "Community health workers",
+    "soc": "21-1094",
+    "national": {
+      "employment": 64700,
+      "medianSalary": 51850,
+      "projectedGrowth": 12.7,
+      "annualOpenings": 7000,
+      "education": "High school diploma or equivalent",
+      "experience": "None",
+      "training": "Short-term on-the-job training",
+      "skillScore": 6.71
+    }
+  },
+  "23-1011": {
+    "occupation": "Lawyers",
+    "soc": "23-1011",
+    "national": {
+      "employment": 863700,
+      "medianSalary": 159670,
+      "projectedGrowth": 4.7,
+      "annualOpenings": 28700,
+      "education": "Doctoral or professional degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 6.17
+    }
+  },
+  "25-1000": {
+    "occupation": "Postsecondary teachers",
+    "soc": "25-1000",
+    "national": {
+      "employment": 1684500,
+      "medianSalary": 82250,
+      "projectedGrowth": 6.0,
+      "annualOpenings": 123800,
+      "education": "Doctoral or professional degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 6.34
+    },
+    "notes": "BLS group row for all postsecondary teachers; education is blank on this row. Doctoral or professional degree is typical for most disciplines; art/drama/music teachers typically need a Master's and career/technical teachers a Bachelor's."
+  },
+  "25-2021": {
+    "occupation": "Elementary school teachers, except special education",
+    "soc": "25-2021",
+    "national": {
+      "employment": 1419300,
+      "medianSalary": 63970,
+      "projectedGrowth": -0.4,
+      "annualOpenings": 87500,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 6.24
+    }
+  },
+  "25-2022": {
+    "occupation": "Middle school teachers, except special and career/technical education",
+    "soc": "25-2022",
+    "national": {
+      "employment": 630100,
+      "medianSalary": 64370,
+      "projectedGrowth": -0.4,
+      "annualOpenings": 38800,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 6.27
+    }
+  },
+  "25-2031": {
+    "occupation": "Secondary school teachers, except special and career/technical education",
+    "soc": "25-2031",
+    "national": {
+      "employment": 1087500,
+      "medianSalary": 72040,
+      "projectedGrowth": -0.2,
+      "annualOpenings": 63500,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 6.19
+    }
+  },
+  "25-2050": {
+    "occupation": "Special education teachers",
+    "soc": "25-2050",
+    "national": {
+      "employment": 584100,
+      "medianSalary": 67170,
+      "projectedGrowth": -0.1,
+      "annualOpenings": 37100,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 6.14
+    },
+    "notes": "BLS group row for all special education teachers; education/experience/training are the values shared by every line beneath it."
+  },
+  "25-9045": {
+    "occupation": "Teaching assistants, except postsecondary",
+    "soc": "25-9045",
+    "national": {
+      "employment": 1463000,
+      "medianSalary": 36780,
+      "projectedGrowth": -0.3,
+      "annualOpenings": 176200,
+      "education": "Some college, no degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 4.41
+    }
+  },
+  "27-1024": {
+    "occupation": "Graphic designers",
+    "soc": "27-1024",
+    "national": {
+      "employment": 253100,
+      "medianSalary": 62960,
+      "projectedGrowth": -1.7,
+      "annualOpenings": 16000,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 4.85
+    }
+  },
+  "27-1026": {
+    "occupation": "Merchandise displayers and window trimmers",
+    "soc": "27-1026",
+    "national": {
+      "employment": 164800,
+      "medianSalary": 39390,
+      "projectedGrowth": 2.7,
+      "annualOpenings": 17200,
+      "education": "High school diploma or equivalent",
+      "experience": "None",
+      "training": "Short-term on-the-job training",
+      "skillScore": 4.29
+    }
+  },
+  "27-2011": {
+    "occupation": "Actors",
+    "soc": "27-2011",
+    "national": {
+      "employment": 67500,
+      "medianSalary": null,
+      "projectedGrowth": 0.0,
+      "annualOpenings": 6300,
+      "education": "Some college, no degree",
+      "experience": "None",
+      "training": "Long-term on-the-job training",
+      "skillScore": 3.19
+    },
+    "notes": "Median annual wage not published in the BLS table (shown as a dash); null here."
+  },
+  "27-2012": {
+    "occupation": "Producers and directors",
+    "soc": "27-2012",
+    "national": {
+      "employment": 181000,
+      "medianSalary": 90360,
+      "projectedGrowth": 4.0,
+      "annualOpenings": 12100,
+      "education": "Bachelor's degree",
+      "experience": "Less than 5 years",
+      "training": "None",
+      "skillScore": 6.42
+    }
+  },
+  "27-2021": {
+    "occupation": "Athletes and sports competitors",
+    "soc": "27-2021",
+    "national": {
+      "employment": 22900,
+      "medianSalary": 66710,
+      "projectedGrowth": 5.5,
+      "annualOpenings": 2200,
+      "education": "No formal educational credential",
+      "experience": "None",
+      "training": "Long-term on-the-job training",
+      "skillScore": 5.49
+    }
+  },
+  "27-2042": {
+    "occupation": "Musicians and singers",
+    "soc": "27-2042",
+    "national": {
+      "employment": 170400,
+      "medianSalary": null,
+      "projectedGrowth": 0.3,
+      "annualOpenings": 17400,
+      "education": "No formal educational credential",
+      "experience": "None",
+      "training": "Long-term on-the-job training",
+      "skillScore": 3.28
+    },
+    "notes": "Median annual wage not published in the BLS table (shown as a dash); null here."
+  },
+  "27-3023": {
+    "occupation": "News analysts, reporters, and journalists",
+    "soc": "27-3023",
+    "national": {
+      "employment": 47100,
+      "medianSalary": 62200,
+      "projectedGrowth": -5.9,
+      "annualOpenings": 3400,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 5.03
+    }
+  },
+  "27-3031": {
+    "occupation": "Public relations specialists",
+    "soc": "27-3031",
+    "national": {
+      "employment": 314500,
+      "medianSalary": 74750,
+      "projectedGrowth": 1.8,
+      "annualOpenings": 23000,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 5.66
+    }
+  },
+  "27-3043": {
+    "occupation": "Writers and authors",
+    "soc": "27-3043",
+    "national": {
+      "employment": 140300,
+      "medianSalary": 76910,
+      "projectedGrowth": -0.3,
+      "annualOpenings": 11900,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "Long-term on-the-job training",
+      "skillScore": 3.97
+    }
+  },
+  "27-4021": {
+    "occupation": "Photographers",
+    "soc": "27-4021",
+    "national": {
+      "employment": 145000,
+      "medianSalary": 44660,
+      "projectedGrowth": -0.7,
+      "annualOpenings": 10700,
+      "education": "High school diploma or equivalent",
+      "experience": "None",
+      "training": "Moderate-term on-the-job training",
+      "skillScore": 5.69
+    }
+  },
+  "27-4032": {
+    "occupation": "Film and video editors",
+    "soc": "27-4032",
+    "national": {
+      "employment": 39400,
+      "medianSalary": 75420,
+      "projectedGrowth": 3.7,
+      "annualOpenings": 3100,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 5.23
+    }
+  },
+  "29-1021": {
+    "occupation": "Dentists, general",
+    "soc": "29-1021",
+    "national": {
+      "employment": 141900,
+      "medianSalary": 170950,
+      "projectedGrowth": 5.7,
+      "annualOpenings": 4200,
+      "education": "Doctoral or professional degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 7.94
+    },
+    "notes": "General dentists only; dental specialists (orthodontists, oral surgeons, etc.) are separate BLS lines."
+  },
+  "29-1051": {
+    "occupation": "Pharmacists",
+    "soc": "29-1051",
+    "national": {
+      "employment": 325200,
+      "medianSalary": 140910,
+      "projectedGrowth": 5.2,
+      "annualOpenings": 12500,
+      "education": "Doctoral or professional degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 7.25
+    }
+  },
+  "29-1071": {
+    "occupation": "Physician assistants",
+    "soc": "29-1071",
+    "national": {
+      "employment": 168900,
+      "medianSalary": 135880,
+      "projectedGrowth": 21.1,
+      "annualOpenings": 11500,
+      "education": "Master's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 7.76
+    }
+  },
+  "29-1123": {
+    "occupation": "Physical therapists",
+    "soc": "29-1123",
+    "national": {
+      "employment": 283700,
+      "medianSalary": 102760,
+      "projectedGrowth": 11.9,
+      "annualOpenings": 13400,
+      "education": "Doctoral or professional degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 7.37
+    }
+  },
+  "29-1141": {
+    "occupation": "Registered nurses",
+    "soc": "29-1141",
+    "national": {
+      "employment": 3465400,
+      "medianSalary": 97550,
+      "projectedGrowth": 5.6,
+      "annualOpenings": 180800,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 7.61
+    }
+  },
+  "29-1171": {
+    "occupation": "Nurse practitioners",
+    "soc": "29-1171",
+    "national": {
+      "employment": 336300,
+      "medianSalary": 132300,
+      "projectedGrowth": 41.0,
+      "annualOpenings": 29400,
+      "education": "Master's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 7.88
+    }
+  },
+  "29-1210": {
+    "occupation": "Physicians",
+    "soc": "29-1210",
+    "national": {
+      "employment": 808800,
+      "medianSalary": 271090,
+      "projectedGrowth": 3.6,
+      "annualOpenings": 20800,
+      "education": "Doctoral or professional degree",
+      "experience": "None",
+      "training": "Internship/residency",
+      "skillScore": 7.29
+    },
+    "notes": "BLS group row covering all physician specialties; BLS leaves education/experience/training blank on this row, so those values are the ones shared by every specialty line beneath it."
+  },
+  "29-1240": {
+    "occupation": "Surgeons",
+    "soc": "29-1240",
+    "national": {
+      "employment": 54000,
+      "medianSalary": 369540,
+      "projectedGrowth": 4.0,
+      "annualOpenings": 1300,
+      "education": "Doctoral or professional degree",
+      "experience": "None",
+      "training": "Internship/residency",
+      "skillScore": 8.19
+    },
+    "notes": "BLS group row covering all surgeon specialties; education/experience/training are the values shared by every surgeon line beneath it."
+  },
+  "29-1292": {
+    "occupation": "Dental hygienists",
+    "soc": "29-1292",
+    "national": {
+      "employment": 225300,
+      "medianSalary": 98100,
+      "projectedGrowth": 8.0,
+      "annualOpenings": 15000,
+      "education": "Associate's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 5.48
+    }
+  },
+  "29-9091": {
+    "occupation": "Athletic trainers",
+    "soc": "29-9091",
+    "national": {
+      "employment": 35200,
+      "medianSalary": 62520,
+      "projectedGrowth": 12.7,
+      "annualOpenings": 2400,
+      "education": "Master's degree",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 6.66
+    }
+  },
+  "31-1120": {
+    "occupation": "Home health and personal care aides",
+    "soc": "31-1120",
+    "national": {
+      "employment": 4677100,
+      "medianSalary": 35800,
+      "projectedGrowth": 18.1,
+      "annualOpenings": 760500,
+      "education": "High school diploma or equivalent",
+      "experience": "None",
+      "training": "Short-term on-the-job training",
+      "skillScore": 4.97
+    }
+  },
+  "31-9092": {
+    "occupation": "Medical assistants",
+    "soc": "31-9092",
+    "national": {
+      "employment": 833900,
+      "medianSalary": 45690,
+      "projectedGrowth": 12.9,
+      "annualOpenings": 109700,
+      "education": "Postsecondary nondegree award",
+      "experience": "None",
+      "training": "None",
+      "skillScore": 6.61
+    }
+  },
+  "33-2011": {
+    "occupation": "Firefighters",
+    "soc": "33-2011",
+    "national": {
+      "employment": 355300,
+      "medianSalary": 59280,
+      "projectedGrowth": 3.7,
+      "annualOpenings": 26800,
+      "education": "Postsecondary nondegree award",
+      "experience": "None",
+      "training": "Long-term on-the-job training", 
+      "skillScore": 7.23
+    }
+  },
+  "33-3012": {
+    "occupation": "Correctional officers and jailers",
+    "soc": "33-3012",
+    "national": {
+      "employment": 397800,
+      "medianSalary": 58940,
+      "projectedGrowth": -7.4,
+      "annualOpenings": 28400,
+      "education": "High school diploma or equivalent",
+      "experience": "None",
+      "training": "Moderate-term on-the-job training",
+      "skillScore": 6.32
+    }
+  },
+  "33-3051": {
+    "occupation": "Police and sheriff's patrol officers",
+    "soc": "33-3051",
+    "national": {
+      "employment": 693200,
+      "medianSalary": 76210,
+      "projectedGrowth": 3.5,
+      "annualOpenings": 51500,
+      "education": "High school diploma or equivalent",
+      "experience": "None",
+      "training": "Moderate-term on-the-job training",
+      "skillScore": 7.12
+    }
+  },
+  "33-9032": {
+    "occupation": "Security guards",
+    "soc": "33-9032",
+    "national": {
+      "employment": 1294300,
+      "medianSalary": 38020,
+      "projectedGrowth": 0.9,
+      "annualOpenings": 156000,
+      "education": "High school diploma or equivalent",
+      "experience": "None",
+      "training": "Short-term on-the-job training",
+      "skillScore": 6.01
+    }
+  },
+  "35-2014": {
+    "occupation": "Cooks, restaurant",
+    "soc": "35-2014",
+    "national": {
+      "employment": 1417500,
+      "medianSalary": 37390,
+      "projectedGrowth": 12.1,
+      "annualOpenings": 218600,
+      "education": "No formal educational credential",
+      "experience": "Less than 5 years",
+      "training": "Moderate-term on-the-job training",
+      "skillScore": 1.89
+    }
+  },
+  "35-3011": {
+    "occupation": "Bartenders",
+    "soc": "35-3011",
+    "national": {
+      "employment": 762600,
+      "medianSalary": 34340,
+      "projectedGrowth": 5.0,
+      "annualOpenings": 121200,
+      "education": "No formal educational credential",
+      "experience": "None",
+      "training": "Short-term on-the-job training",
+      "skillScore": 4.43
+    }
+  },
+  "35-3023": {
+    "occupation": "Fast food and counter workers",
+    "soc": "35-3023",
+    "national": {
+      "employment": 3855900,
+      "medianSalary": 31200,
+      "projectedGrowth": 5.8,
+      "annualOpenings": 827400,
+      "education": "No formal educational credential",
+      "experience": "None",
+      "training": "Short-term on-the-job training",
+      "skillScore": 2.06
+    }
+  },
+  "35-3031": {
+    "occupation": "Waiters and waitresses",
+    "soc": "35-3031",
+    "national": {
+      "employment": 2284400,
+      "medianSalary": 35230,
+      "projectedGrowth": 2.0,
+      "annualOpenings": 423100,
+      "education": "No formal educational credential",
+      "experience": "None",
+      "training": "Short-term on-the-job training",
+      "skillScore": 2.87
+    }
+  },
+  "37-2011": {
+    "occupation": "Janitors and cleaners, except maids and housekeeping cleaners",
+    "soc": "37-2011",
+    "national": {
+      "employment": 2432600,
+      "medianSalary": 36840,
+      "projectedGrowth": 2.2,
+      "annualOpenings": 321800,
+      "education": "No formal educational credential",
+      "experience": "None",
+      "training": "Short-term on-the-job training",
+      "skillScore": 2.62
+    }
+  },
+  "37-3011": {
+    "occupation": "Landscaping and groundskeeping workers",
+    "soc": "37-3011",
+    "national": {
+      "employment": 1188600,
+      "medianSalary": 39150,
+      "projectedGrowth": 4.7,
+      "annualOpenings": 149500,
+      "education": "No formal educational credential",
+      "experience": "None",
+      "training": "Short-term on-the-job training",
+      "skillScore": 2.85
+    }
+  },
+  "41-1011": {
+    "occupation": "First-line supervisors of retail sales workers",
+    "soc": "41-1011",
+    "national": {
+      "employment": 1419800,
+      "medianSalary": 48520,
+      "projectedGrowth": -3.7,
+      "annualOpenings": 113500,
+      "education": "High school diploma or equivalent",
+      "experience": "Less than 5 years",
+      "training": "None",
+      "skillScore": 5.51
+    }
+  },
+  "41-2011": {
+    "occupation": "Cashiers",
+    "soc": "41-2011",
+    "national": {
+      "employment": 3106300,
+      "medianSalary": 32880,
+      "projectedGrowth": -6.5,
+      "annualOpenings": 521300,
+      "education": "No formal educational credential",
+      "experience": "None",
+      "training": "Short-term on-the-job training",
+      "skillScore": 2.36
+    }
+  },
+  "41-2031": {
+    "occupation": "Retail salespersons",
+    "soc": "41-2031",
+    "national": {
+      "employment": 3998100,
+      "medianSalary": 35410,
+      "projectedGrowth": -0.3,
+      "annualOpenings": 520600,
+      "education": "No formal educational credential",
+      "experience": "None",
+      "training": "Short-term on-the-job training",
+      "skillScore": 4.01
+    }
+  },
+  "41-3031": {
+    "occupation": "Securities, commodities, and financial services sales agents",
+    "soc": "41-3031",
+    "national": {
+      "employment": 531000,
+      "medianSalary": 78660,
+      "projectedGrowth": 1.4,
+      "annualOpenings": 35100,
+      "education": "Bachelor's degree",
+      "experience": "None",
+      "training": "Moderate-term on-the-job training",
+      "skillScore": 5.35
+    }
+  },
+  "43-4051": {
+    "occupation": "Customer service representatives",
+    "soc": "43-4051",
+    "national": {
+      "employment": 2666000,
+      "medianSalary": 44770,
+      "projectedGrowth": -5.3,
+      "annualOpenings": 289500,
+      "education": "High school diploma or equivalent",
+      "experience": "None",
+      "training": "Short-term on-the-job training",
+      "skillScore": 4.82
+    }
+  },
+  "43-6011": {
+    "occupation": "Executive secretaries and executive administrative assistants",
+    "soc": "43-6011",
+    "national": {
+      "employment": 489300,
+      "medianSalary": 76590,
+      "projectedGrowth": 0.0,
+      "annualOpenings": 43300,
+      "education": "High school diploma or equivalent",
+      "experience": "Less than 5 years",
+      "training": "None",
+      "skillScore": 4.83
+    }
+  },
+  "43-6014": {
+    "occupation": "Secretaries and administrative assistants, except legal, medical, and executive",
+    "soc": "43-6014",
+    "national": {
+      "employment": 1889800,
+      "medianSalary": 47540,
+      "projectedGrowth": -6.0,
+      "annualOpenings": 163900,
+      "education": "High school diploma or equivalent",
+      "experience": "None",
+      "training": "Short-term on-the-job training",
+      "skillScore": 3.59
+    }
+  },
+  "47-2031": {
+    "occupation": "Carpenters",
+    "soc": "47-2031",
+    "national": {
+      "employment": 889700,
+      "medianSalary": 60580,
+      "projectedGrowth": 3.9,
+      "annualOpenings": 62800,
+      "education": "High school diploma or equivalent",
+      "experience": "None",
+      "training": "Apprenticeship",
+      "skillScore": 6.01
+    }
+  },
+  "47-2061": {
+    "occupation": "Construction laborers",
+    "soc": "47-2061",
+    "national": {
+      "employment": 1489300,
+      "medianSalary": 47120,
+      "projectedGrowth": 7.3,
+      "annualOpenings": 120000,
+      "education": "No formal educational credential",
+      "experience": "None",
+      "training": "Short-term on-the-job training",
+      "skillScore": 3.68
+    }
+  },
+  "47-2111": {
+    "occupation": "Electricians",
+    "soc": "47-2111",
+    "national": {
+      "employment": 821000,
+      "medianSalary": 63190,
+      "projectedGrowth": 9.2,
+      "annualOpenings": 72700,
+      "education": "High school diploma or equivalent",
+      "experience": "None",
+      "training": "Apprenticeship",
+      "skillScore": 6.92
+    }
+  },
+  "47-2152": {
+    "occupation": "Plumbers, pipefitters, and steamfitters",
+    "soc": "47-2152",
+    "national": {
+      "employment": 510600,
+      "medianSalary": 63800,
+      "projectedGrowth": 6.8,
+      "annualOpenings": 42000,
+      "education": "High school diploma or equivalent",
+      "experience": "None",
+      "training": "Apprenticeship",
+      "skillScore": 5.39
+    }
+  },
+  "49-9021": {
+    "occupation": "Heating, air conditioning, and refrigeration mechanics and installers",
+    "soc": "49-9021",
+    "national": {
+      "employment": 440900,
+      "medianSalary": 61010,
+      "projectedGrowth": 10.9,
+      "annualOpenings": 40600,
+      "education": "Postsecondary nondegree award",
+      "experience": "None",
+      "training": "Long-term on-the-job training",
+      "skillScore": 6.16
+    }
+  },
+  "49-9041": {
+    "occupation": "Industrial machinery mechanics",
+    "soc": "49-9041",
+    "national": {
+      "employment": 446900,
+      "medianSalary": 64520,
+      "projectedGrowth": 17.8,
+      "annualOpenings": 44400,
+      "education": "High school diploma or equivalent",
+      "experience": "None",
+      "training": "Long-term on-the-job training",
+      "skillScore": 4.51
+    }
+  },
+  "51-1011": {
+    "occupation": "First-line supervisors of production and operating workers",
+    "soc": "51-1011",
+    "national": {
+      "employment": 679900,
+      "medianSalary": 74450,
+      "projectedGrowth": 1.8,
+      "annualOpenings": 61000,
+      "education": "High school diploma or equivalent",
+      "experience": "Less than 5 years",
+      "training": "None",
+      "skillScore": 6.56
+    }
+  },
+  "51-2090": {
+    "occupation": "Miscellaneous assemblers and fabricators",
+    "soc": "51-2090",
+    "national": {
+      "employment": 1403500,
+      "medianSalary": 44650,
+      "projectedGrowth": 1.1,
+      "annualOpenings": 138700,
+      "education": "High school diploma or equivalent",
+      "experience": "None",
+      "training": "Moderate-term on-the-job training",
+      "skillScore": 3.65
+    }
+  },
+  "51-9061": {
+    "occupation": "Inspectors, testers, sorters, samplers, and weighers",
+    "soc": "51-9061",
+    "national": {
+      "employment": 602000,
+      "medianSalary": 48570,
+      "projectedGrowth": 2.5,
+      "annualOpenings": 66700,
+      "education": "High school diploma or equivalent",
+      "experience": "None",
+      "training": "Moderate-term on-the-job training",
+      "skillScore": 4.43
+    }
+  },
+  "53-2012": {
+    "occupation": "Commercial pilots",
+    "soc": "53-2012",
+    "national": {
+      "employment": 50400,
+      "medianSalary": 123220,
+      "projectedGrowth": 5.2,
+      "annualOpenings": 5200,
+      "education": "Postsecondary nondegree award",
+      "experience": "None",
+      "training": "Moderate-term on-the-job training",
+      "skillScore": 7.23
+    }
+  },
+  "53-2031": {
+    "occupation": "Flight attendants",
+    "soc": "53-2031",
+    "national": {
+      "employment": 133700,
+      "medianSalary": 63580,
+      "projectedGrowth": 8.8,
+      "annualOpenings": 18500,
+      "education": "High school diploma or equivalent",
+      "experience": "Less than 5 years",
+      "training": "Moderate-term on-the-job training",
+      "skillScore": 5.51
+    }
+  },
+  "53-3032": {
+    "occupation": "Heavy and tractor-trailer truck drivers",
+    "soc": "53-3032",
+    "national": {
+      "employment": 2221200,
+      "medianSalary": 58640,
+      "projectedGrowth": 3.8,
+      "annualOpenings": 214500,
+      "education": "Postsecondary nondegree award",
+      "experience": "None",
+      "training": "Short-term on-the-job training",
+      "skillScore": 3.53
+    }
+  },
+  "53-3033": {
+    "occupation": "Light truck drivers",
+    "soc": "53-3033",
+    "national": {
+      "employment": 1068500,
+      "medianSalary": 44860,
+      "projectedGrowth": 6.3,
+      "annualOpenings": 107200,
+      "education": "High school diploma or equivalent",
+      "experience": "None",
+      "training": "Short-term on-the-job training",
+      "skillScore": 3.63
+    }
+  },
+  "53-7062": {
+    "occupation": "Laborers and freight, stock, and material movers, hand",
+    "soc": "53-7062",
+    "national": {
+      "employment": 2940300,
+      "medianSalary": 40240,
+      "projectedGrowth": 1.8,
+      "annualOpenings": 340500,
+      "education": "No formal educational credential",
+      "experience": "None",
+      "training": "Short-term on-the-job training",
+      "skillScore": 2.81
+    }
+  },
+  "53-7065": {
+    "occupation": "Stockers and order fillers",
+    "soc": "53-7065",
+    "national": {
+      "employment": 2804300,
+      "medianSalary": 37330,
+      "projectedGrowth": 8.9,
+      "annualOpenings": 430700,
+      "education": "No formal educational credential",
+      "experience": "None",
+      "training": "Short-term on-the-job training",
+      "skillScore": 2.95
+    }
+  }
+}

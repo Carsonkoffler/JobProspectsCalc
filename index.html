@@ -1,0 +1,1206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Professional Outlook | Job Prospects Calculator</title>
+<style>
+:root{
+  --navy:#18324b; --ink:#233447; --muted:#68798a; --line:#dce4eb;
+  --bg:#f3f6f9; --panel:#fff; --blue:#547c9e; --blue-soft:#eaf1f6;
+  --green:#23856d; --amber:#bd8545; --shadow:0 8px 28px rgba(26,48,69,.07);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+button,input,select{font:inherit}
+.topbar{background:#fff;border-bottom:1px solid var(--line)}
+.topbar-inner{max-width:1120px;margin:auto;padding:17px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;color:var(--navy);font-weight:750;letter-spacing:.02em}
+.brand-mark{width:34px;height:34px;border-radius:9px;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:18px}
+.brand small{display:block;color:var(--muted);font-size:11px;font-weight:500;letter-spacing:.08em}
+.beta{border:1px solid #d6e1e9;background:#f7fafc;color:#61798d;border-radius:999px;padding:5px 10px;font-size:11px;font-weight:700;letter-spacing:.08em}
+main{max-width:1120px;margin:32px auto;padding:0 24px 60px}
+.intro{margin-bottom:24px}
+.eyebrow{font-size:11px;font-weight:750;letter-spacing:.13em;color:var(--blue);text-transform:uppercase}
+h1{font-size:30px;line-height:1.2;margin:7px 0;color:var(--navy);letter-spacing:-.03em}
+.lead{max-width:760px;color:var(--muted);margin:8px 0 0}
+.stepper{display:flex;gap:8px;flex-wrap:wrap;margin:25px 0}
+.step{display:flex;align-items:center;gap:8px;padding:9px 13px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--muted);font-size:12px;font-weight:650}
+.step .num{width:21px;height:21px;border-radius:50%;display:grid;place-items:center;background:#edf1f4;color:#637588;font-size:11px}
+.step.active{border-color:#9db5c9;background:#f5f9fc;color:var(--navy)}
+.step.active .num{background:var(--navy);color:white}
+.step.done .num{background:#e3f1ec;color:var(--green)}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:20px;align-items:start}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:13px;box-shadow:var(--shadow)}
+.card-main{padding:26px}
+.card-side{padding:20px;position:sticky;top:18px}
+h2{font-size:19px;color:var(--navy);margin:0 0 5px;letter-spacing:-.015em}
+.section-sub{color:var(--muted);font-size:13px;margin:0 0 22px}
+.section-header{font-size:14px;font-weight:750;color:var(--navy);margin:24px 0 12px;padding-bottom:6px;border-bottom:1px solid var(--line);text-transform:uppercase;letter-spacing:.05em}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:17px}
+.field{display:flex;flex-direction:column;gap:6px;min-width:0}
+.field.full{grid-column:1/-1}
+label{font-size:12px;font-weight:700;color:#40566a}
+.hint{font-size:11px;color:#82909d;margin-top:-3px}
+input,select{width:100%;border:1px solid #ccd7e0;border-radius:7px;padding:11px 12px;background:#fff;color:var(--ink);outline:none}
+input:focus,select:focus{border-color:#7898b3;box-shadow:0 0 0 3px rgba(84,124,158,.12)}
+input[type=checkbox]{width:auto}
+.inline-check{display:flex;align-items:center;gap:9px;color:#536678;font-size:12px}
+.actions{display:flex;justify-content:space-between;gap:12px;margin-top:26px;padding-top:20px;border-top:1px solid var(--line)}
+.btn{border:0;border-radius:7px;padding:11px 17px;font-weight:700;cursor:pointer}
+.btn-primary{background:var(--navy);color:#fff}
+.btn-primary:hover{background:#244b6b}
+.btn-secondary{background:#eef2f5;color:#40566a}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.side-title{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:#718395;font-weight:750;margin-bottom:12px}
+.side-item{display:flex;gap:10px;margin:14px 0;color:#637588;font-size:12px}
+.side-icon{width:25px;height:25px;flex:none;border-radius:7px;background:var(--blue-soft);color:var(--blue);display:grid;place-items:center;font-weight:800}
+.side-note{border-top:1px solid var(--line);margin-top:18px;padding-top:15px;color:#84919c;font-size:11px}
+.range-wrap{display:grid;grid-template-columns:1fr 74px;gap:12px;align-items:center}
+input[type=range]{padding:0;accent-color:var(--blue);box-shadow:none}
+.range-value{text-align:center;background:#f4f7f9;border:1px solid var(--line);padding:8px;border-radius:6px;font-size:12px;font-weight:700}
+.market-note{background:#f4f8fb;border:1px solid #dce7ef;border-radius:8px;padding:12px 14px;color:#64798b;font-size:12px;margin:0 0 19px}
+.market-tag{display:inline-block;margin-left:6px;color:#66839a;background:#e7eff5;border-radius:4px;padding:2px 5px;font-size:9px;text-transform:uppercase;letter-spacing:.06em}
+.result-top{display:flex;justify-content:space-between;gap:20px;align-items:flex-start}
+.score-label{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:#718395;font-weight:750}
+.score{font-size:46px;line-height:1.1;font-weight:760;letter-spacing:-.05em;color:var(--navy);margin:7px 0}
+.score-caption{font-size:12px;color:var(--muted)}
+.report-id{text-align:right;color:#82909d;font-size:11px}
+.report-id strong{display:block;color:#52697d;font-size:12px}
+.rule{border:0;border-top:1px solid var(--line);margin:22px 0}
+.chart-title{font-size:14px;font-weight:750;color:var(--navy);margin-bottom:3px}
+.chart-sub{font-size:11px;color:#82909d;margin-bottom:10px}
+.chart-wrap{width:100%;overflow:visible}
+.chart-wrap svg{width:100%;height:auto;display:block}
+.legend{display:flex;gap:18px;flex-wrap:wrap;margin-top:5px}
+.legend span{display:flex;align-items:center;gap:6px;color:#718395;font-size:11px}
+.dot{width:9px;height:9px;border-radius:50%;display:inline-block}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.metric{background:#f7f9fb;border:1px solid #e4eaf0;border-radius:8px;padding:12px}
+.metric small{display:block;color:#7b8b99;font-size:10px;margin-bottom:4px}
+.metric strong{font-size:17px;color:var(--navy)}
+.result-disclaimer{font-size:11px;color:#8996a1;line-height:1.5;margin-top:18px}
+.processing{text-align:center;padding:55px 20px}
+.spinner{width:38px;height:38px;border:3px solid #e2eaf0;border-top-color:var(--blue);border-radius:50%;animation:spin .9s linear infinite;margin:0 auto 18px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.processing p{color:var(--muted);font-size:13px}
+.hidden{display:none!important}
+.researcher{margin-top:24px;border:1px dashed #c8d4de;border-radius:9px;background:#f8fafb;padding:13px 15px}
+.researcher summary{font-size:11px;color:#6d8192;font-weight:750;cursor:pointer;letter-spacing:.04em}
+.researcher-content{padding-top:15px}
+.researcher-content p{font-size:11px;color:#788895;margin:0 0 12px}
+.research-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.research-grid label{font-size:10px}
+.research-grid input,.research-grid select{font-size:12px;padding:8px}
+.footer{max-width:1120px;margin:0 auto;padding:0 24px 30px;color:#99a4ad;font-size:10px}
+.print-only{display:none}
+@media print{
+  .stepper, .actions, .intro, .lead {display:none}
+  .print-only{display:block; margin-top:20px}
+  #printProfileSummary{page-break-before: always;}
+}
+@media(max-width:800px){.layout{grid-template-columns:1fr}.card-side{position:static}.card-side .side-items{display:grid;grid-template-columns:1fr 1fr;gap:4px}.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){main{margin-top:22px;padding:0 14px 40px}.topbar-inner{padding:13px 15px}.card-main{padding:19px}.grid,.research-grid{grid-template-columns:1fr}h1{font-size:25px}.metrics{grid-template-columns:1fr}.result-top{display:block}.report-id{text-align:left;margin-top:12px}.step{font-size:10px;padding:7px 9px}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand"><div class="brand-mark">P</div><div>PROFESSIONAL OUTLOOK<small>EMPLOYMENT PROSPECTS ASSESSMENT</small></div></div>
+    <div class="beta">BETA MODEL · 0.9</div>
+  </div>
+</header>
+
+<main>
+  <div class="intro">
+    <div class="eyebrow">Career analytics - Applicant assessment</div>
+    <h1>Job Prospects Calculator</h1>
+    <p class="lead">Estimate your employment prospects by assessing your professional background alongside current conditions in your intended job market.</p>
+  </div>
+
+  <div class="stepper" aria-label="Calculator steps">
+    <div class="step active" data-step="1"><span class="num">1</span> Position</div>
+    <div class="step" data-step="2"><span class="num">2</span> Your profile</div>
+    <div class="step" data-step="3"><span class="num">3</span> Job market</div>
+    <div class="step" data-step="4"><span class="num">4</span> Results</div>
+  </div>
+
+  <div id="formView" class="layout">
+    <section class="card card-main">
+      <div id="page1" class="page">
+        <h2>Position information</h2>
+        <p class="section-sub">Identify the type of opportunity you are interested in pursuing.</p>
+
+        <div class="grid">
+          <div class="field full">
+            <label for="sector">Professional sector</label>
+            <select id="sector">
+              <option value="">Select a professional sector</option>
+            </select>
+          </div>
+
+          <div class="field full">
+            <label for="position">Position or occupation of interest</label>
+            <select id="position" disabled>
+              <option value="">Select a sector first</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="careerLevel">Career level for position you are interested in</label>
+            <select id="careerLevel">
+              <option value="">Select a career level</option>
+              <option>Internship</option>
+              <option>Graduate / Professional Student</option>
+              <option>Entry Level</option>
+              <option>Associate</option>
+              <option>Mid-level</option>
+              <option>Senior</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="location">Intended employment location</label>
+            <input id="location" type="text" placeholder="e.g., San Diego, CA">
+          </div>
+        </div>
+
+        <div class="actions">
+          <span></span>
+          <button class="btn btn-primary" onclick="goTo(2)">
+            Continue to profile →
+          </button>
+        </div>
+      </div>
+
+      <div id="page2" class="page hidden">
+        <h2>Your professional profile</h2>
+        <p class="section-sub">Enter information about your education, experience, and qualifications.</p>
+        
+        <!-- BUCKET 1: Academic Experience -->
+        <div class="section-header">Academic Experience</div>
+        <div class="grid">
+          <div class="field">
+            <label for="degree">Highest completed degree</label>
+            <select id="degree"><option value="1">High school / equivalent</option><option value="2">Associate degree</option><option value="3" selected>Bachelor's degree</option><option value="4">Master's degree</option><option value="5">Doctoral / professional degree</option></select>
+          </div>
+          <div class="field">
+            <label for="past_gpa">Academic performance (optional)</label>
+            <select id="past_gpa">
+              <option value="na">Prefer not to report</option>
+              <option>Below 2.0</option>
+              <option>2.0–2.49</option>
+              <option>2.5–2.74</option>
+              <option>2.75–2.99</option>
+              <option>3.0–3.49</option>
+              <option>3.5–3.74</option>
+              <option>3.75–4.0</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label class="inline-check">
+              <input type="checkbox" id="currentlyEnrolled" name="choice" value="yes">
+              I am currently in pursuit of a degree or credential
+            </label>
+          </div>
+          <div class="field">
+            <label for="degreeSeeking">Degree Pursuing</label>
+            <select id="degreeSeeking">
+              <option value="1">High school / equivalent</option>
+              <option value="2">Associate degree</option>
+              <option value="3">Bachelor's degree</option>
+              <option value="4">Master's degree</option>
+              <option value="5">Doctoral / professional degree</option>
+              <option value="6">Not currently enrolled</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="currentEdu">Current year of school</label>
+            <select id="currentEdu">
+              <option>First year</option>
+              <option>Second year</option>
+              <option>Third year</option>
+              <option>Fourth year</option>
+              <option>Not currently enrolled</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="fieldStudy">Field of study (if applicable)</label>
+            <input id="fieldStudy" placeholder="e.g., Psychology">
+          </div>
+          <div class="field">
+            <label for="current_gpa">Current academic performance (optional)</label>
+            <select id="current_gpa">
+              <option value="na" selected>Prefer not to report</option>
+              <option>Below 2.0</option>
+              <option>2.0–2.49</option>
+              <option>2.5–2.74</option>
+              <option>2.75–2.99</option>
+              <option>3.0–3.49</option>
+              <option>3.5–3.74</option>
+              <option>3.75–4.0</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- BUCKET 2: Work Experience -->
+        <div class="section-header">Work Experience</div>
+        <div class="grid">
+          <div class="field">
+            <label for="years">Years of relevant work experience</label>
+            <input id="years" type="number" min="0" max="50" step=".5" value="0"> 
+          </div>
+          <div class="field">
+            <label for="numJobs">Number of relevant jobs</label>
+            <select id="numJobs">
+              <option value="0">0</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4+</option>
+            </select>
+          </div>
+          
+          <!-- Dynamic Job Fields Container -->
+          <div id="jobDetailsContainer" class="field full"></div>
+
+          <div class="field">
+            <label for="numInternships">Internships / research placements</label>
+            <select id="numInternships">
+              <option value="0" selected>0</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3+</option>
+            </select>
+          </div>
+          <!-- Dynamic Internship Fields Container -->
+          <div id="internshipDetailsContainer" class="field full"></div>
+
+          <div class="field">
+            <label for="numCertifications">Relevant certifications / training</label>
+            <select id="numCertifications">
+              <option value="0" selected>0</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3+</option>
+            </select>
+          </div>
+          <div id="certificationDetailsContainer" class="field full"></div>
+
+
+          <div class="field full">
+            <label for="skills">Relevant skills</label>
+            <input id="skills" placeholder="e.g., Data analysis, writing, R, project coordination">
+            <span class="hint">Separate skills with commas.</span>
+          </div>
+
+         <div class="field full">
+            <label for="otherInfo">Other relevant information</label>
+            <input id="otherInfo" placeholder="e.g., Languages spoken, special projects, awards">
+            <span class="hint">Separate items with commas.</span>
+          </div>
+        </div>
+
+        <!-- BUCKET 3: Leadership & Activities -->
+        <div class="section-header">Leadership & Activities</div>
+        <div class="grid">
+          <div class="field">
+            <label for="numLeadership">Leadership Positions</label>
+            <select id="numLeadership">
+              <option value="0">0</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3+</option>
+            </select>
+          </div>
+           <div id="leadershipDetailsContainer" class="field full"></div>
+
+          <div class="field">
+            <label for="numOrganizational">Organizational Memberships</label>
+            <select id="numOrganizational">
+              <option value="0" selected>0</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4+</option>
+            </select>
+          </div>
+          <div id="organizationalDetailsContainer" class="field full"></div>
+          
+          <div class="field"> <!-- Create a dynamic container for service experience fields -->
+            <label for="numService">Volunteer / Community Service experience</label>
+            <select id="numService">
+              <option value="0" selected>0</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3+</option>
+            </select>
+          </div>
+          <div id="serviceDetailsContainer" class="field full"></div>
+        
+        </div>
+
+        <div class="actions"><button class="btn btn-secondary" onclick="goTo(1)">← Back</button><button class="btn btn-primary" onclick="goTo(3)">Continue to job market →</button></div>
+      </div>
+
+      <div id="page3" class="page hidden">
+        <h2>Employment market characteristics</h2>
+        <p class="section-sub">Review market indicators associated with your selected position. You may adjust these estimates before generating your report.</p>
+        <div class="market-note"><strong>Position-matched market profile</strong><br>The following occupational indicators are populated using the selected occupation's BLS data. You may review these indicators and adjust market assumptions where permitted.</div>
+        <div class="grid">
+          <div class="field">
+            <label for="employment">
+              Current occupational employment (persons)
+              <span class="market-tag">BLS data</span>
+            </label>
+            <input id="employment" type="number" min="0" disabled>
+          </div>
+          <div class="field">
+            <label for="growth">
+              Projected occupational employment growth (%)
+              <span class="market-tag">BLS data</span>
+            </label>
+            <input id="growth" type="number" min="-20" max="50" step=".5" disabled>
+            <span class="hint">Projected employment growth for this occupation.</span>
+          </div>
+          <div class="field">
+            <label for="demand">
+              Average occupational skill score
+              <span class="market-tag">BLS data</span>
+            </label>
+            <div class="range-wrap">
+              <input id="demand" type="range" min="1" max="10" step="0.01" value="5"
+                oninput="document.getElementById('demandValue').textContent=this.value+'/10'">
+              <div class="range-value" id="demandValue">5.00/10</div>
+            </div>
+            <span class="hint">Mean BLS skill percentile across 17 core skills (0–10 scale)</span>
+          </div>
+          <div class="field">
+            <label for="educationReq">
+              Typical education requirement
+              <span class="market-tag">BLS data</span>
+            </label>
+            <select id="educationReq" disabled><option value="">Select education</option><option>No formal educational credential</option><option>High school diploma or equivalent</option><option>Some college, no degree</option><option>Postsecondary nondegree award</option><option>Associate's degree</option><option>Bachelor's degree</option><option>Master's degree</option><option>Doctoral or professional degree</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="experienceReq">
+              Typical experience requirement
+              <span class="market-tag">BLS data</span>
+            </label>
+            <select id="experienceReq" disabled><option value="">Select experience</option><option>None</option><option>Less than 5 years</option><option>5 years or more</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="salary">
+              Median annual salary ($)
+              <span class="market-tag">BLS data</span>
+            </label>
+            <input id="salary" type="number" min="0" step="1000" disabled>
+          </div>
+          <div class="field">
+            <label for="openings">
+              Average annual job openings
+              <span class="market-tag">BLS data</span>
+            </label>
+            <input id="openings" type="number" min="0" step="100" disabled>
+          </div>
+          <div class="field">
+            <label for="training">
+              Typical on-the-job training
+              <span class="market-tag">BLS data</span>
+            </label>
+            <input id="training" type="text" disabled>
+          </div>
+          <div class="field full">
+            <label class="inline-check"><input id="editMarket" type="checkbox" checked> I would like to review and adjust market assumptions</label>
+            <span class="hint">Market assumptions are editable. Uncheck to lock populated values.</span>
+          </div>
+        </div>
+        <div class="actions"><button class="btn btn-secondary" onclick="goTo(2)">← Back</button><button class="btn btn-primary" onclick="calculate()">Generate job prospects report →</button></div>
+      </div>
+
+      <div id="page4" class="page hidden">
+        <div class="processing">
+          <div class="spinner"></div>
+          <h2>Generating your professional outlook</h2>
+          <p id="processingText">Evaluating professional qualifications...</p>
+          <p style="font-size:11px;color:#91a0ad">Please wait while the assessment is prepared.</p>
+        </div>
+      </div>
+
+      <div id="results" class="hidden">
+        <div class="result-top">
+          <div>
+            <div class="score-label">Estimated probability of receiving an offer upon graduation</div>
+            <div class="score" id="mainScore">68.0%</div>
+            <div class="score-caption">Predicted employment probability for selected position</div>
+          </div>
+          <div class="report-id">
+            ASSESSMENT REPORT
+            <strong id="reportDate">MODEL OUTPUT · 0.9</strong>
+            <div style="margin-top:7px; font-size:14px; color: #333; font-weight:bold" id="reportPosition">Research Assistant</div>
+          </div>
+        </div>
+        <hr class="rule">
+        <div class="chart-title">Reference applicant distribution</div>
+        <div class="chart-sub">Distribution of predicted offer probabilities among applicants pursuing comparable positions</div>
+        <div class="chart-wrap">
+          <svg id="distributionChart" viewBox="0 0 680 300" role="img" aria-label="Distribution of predicted job prospects with individual placement marker"></svg>
+        </div>
+        <div class="legend">
+          <span><i class="dot" style="background:#23856d"></i>Your estimated placement</span>
+          <span><i class="dot" style="background:#7895b5"></i>Reference distribution</span>
+        </div>
+        <hr class="rule">
+        <div class="metrics">
+          <div class="metric">
+            <small>YOUR ESTIMATE</small>
+            <strong id="yourMetric">68.0%</strong>
+          </div>
+          <div class="metric">
+            <small>DISTRIBUTION PERCENTILE</small>
+            <strong id="percentileMetric">79th</strong>
+          </div>
+          <div class="metric">
+            <small>PROJECTED MARKET GROWTH</small>
+            <strong id="marketGrowthMetric">+8.9%</strong>
+          </div>
+        </div>
+        <div id="printProfileSummary" class="print-only">
+          <hr class="rule">
+          <h3>Submitted Applicant Profile</h3>
+          <div id="printProfileContent"></div>
+        </div>
+        <div class="result-disclaimer">
+          This report presents an estimated outcome based on selected professional profile and employment-market assumptions. Estimates are subject to uncertainty and should not be interpreted as guarantees of employment.
+        </div>
+        <div class="actions">
+          <button class="btn btn-secondary" onclick="goTo(1)">Edit profile</button>
+          <button class="btn btn-primary" onclick="printReport()">Print report</button></div>
+      </div>
+    </section>
+
+    <aside class="card card-side">
+      <div class="side-title">Assessment overview</div>
+      <div class="side-items">
+        <div class="side-item"><div class="side-icon">01</div><div><strong>Position details</strong><br>Identify your intended occupation and career level.</div></div>
+        <div class="side-item"><div class="side-icon">02</div><div><strong>Applicant profile</strong><br>Summarize your education and professional background.</div></div>
+        <div class="side-item"><div class="side-icon">03</div><div><strong>Market conditions</strong><br>Review characteristics of selected employment market.</div></div>
+        <div class="side-item"><div class="side-icon">04</div><div><strong>Outlook report</strong><br>Review estimated employment prospects.</div></div>
+      </div>
+      <div class="side-note">Your information is used to prepare this assessment in the current browser session. This prototype does not transmit data to a server.</div>
+    </aside>
+  </div>
+
+  <!-- TO DO: CARSON -- Hide the researcher controls by default -->
+  <details class="researcher" id="researchControls">
+    <summary>RESEARCHER SETTINGS · PROTOTYPE CONFIGURATION</summary>
+    <div class="researcher-content">
+      <p>These controls are for stimulus development and testing. They are not part of participant-facing workflow. Displayed experimental scores are assigned here and are not calculated from profile entries.</p>
+      <div class="research-grid">
+        <div class="field"><label for="condition">Feedback condition</label><select id="condition"><option value="up">Participant higher than comparison</option><option value="down" selected>Participant lower than comparison</option></select></div>
+        <div class="field"><label for="participantScore">Participant estimate (%)</label><input id="participantScore" type="number" min="1" max="99" value="68"></div>
+        <div class="field"><label for="comparisonScore">Comparison estimate (%)</label><input id="comparisonScore" type="number" min="1" max="99" value="82"></div>
+        <div class="field"><label for="distributionMean">Reference distribution mean (%)</label><input id="distributionMean" type="number" min="1" max="99" value="55"></div>
+        <div class="field"><label for="distributionSD">Reference distribution SD</label><input id="distributionSD" type="number" min="5" max="35" value="16"></div>
+        <div class="field"><label for="showComparison">Show comparison marker</label><select id="showComparison"><option value="yes">Yes</option><option value="no">No</option></select></div>
+      </div>
+      <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap"><button class="btn btn-secondary" onclick="applyCondition()">Apply condition settings</button><button class="btn btn-secondary" onclick="resetAll()">Reset prototype</button></div>
+    </div>
+  </details>
+</main>
+<div class="footer">PROFESSIONAL OUTLOOK · INTERACTIVE STUDY PROTOTYPE · NOT A VALIDATED EMPLOYMENT PREDICTION MODEL</div>
+
+<script>
+let occupationData = {};
+let marketData = {};
+let currentStep = 1;
+
+const params = new URLSearchParams(window.location.search);
+  const isResearcherMode =
+    params.get("researcher") === "1" || window.location.hash === "#researcher";
+
+  const panel = document.getElementById("researchControls");
+  if (panel && isResearcherMode) {
+    panel.hidden = false;
+  }
+
+async function loadData() {
+  try {
+    const [occupationResponse, marketResponse] = await Promise.all([
+      fetch("./sectors.json"),
+      fetch("./marketData.json")
+    ]);
+
+    if (!occupationResponse.ok || !marketResponse.ok) {
+      throw new Error("Could not load JSON files.");
+    }
+
+    occupationData = await occupationResponse.json();
+    marketData = await marketResponse.json();
+
+    populateSectors();
+
+  } catch (error) {
+    console.error("Error loading calculator data:", error);
+    alert("Unable to load occupation data. Please check JSON files and local server.");
+  }
+}
+
+function populateSectors() {
+  const sectorSelect = document.getElementById("sector");
+  sectorSelect.innerHTML = '<option value="">Select a professional sector</option>';
+
+  occupationData.sectors.forEach(sector => {
+    const option = document.createElement("option");
+    option.value = sector.id;
+    option.textContent = sector.name;
+    sectorSelect.appendChild(option);
+  });
+}
+
+function populateOccupations() {
+  const sectorID = document.getElementById("sector").value;
+  const positionSelect = document.getElementById("position");
+
+  positionSelect.innerHTML = '<option value="">Select an occupation</option>';
+  clearMarketData();
+
+  if (!sectorID) {
+    positionSelect.disabled = true;
+    return;
+  }
+
+  const selectedSector = occupationData.sectors.find(sector => sector.id === sectorID);
+  if (!selectedSector) return;
+
+  selectedSector.occupations.forEach(occupation => {
+    const option = document.createElement("option");
+    option.value = occupation.soc;
+    option.textContent = occupation.label;
+    positionSelect.appendChild(option);
+  });
+
+  positionSelect.disabled = false;
+}
+
+function clearMarketData() {
+  ["employment", "growth", "salary", "openings", "training"].forEach(id => {
+    const field = document.getElementById(id);
+    if (field) field.value = "";
+  });
+
+  document.getElementById("demand").value = 5;
+  document.getElementById("demandValue").textContent = "5.00/10";
+  document.getElementById("educationReq").value = "";
+  document.getElementById("experienceReq").value = "";
+}
+
+function updateMarket() {
+  const soc = document.getElementById("position").value;
+  if (!soc) {
+    clearMarketData();
+    return;
+  }
+
+  const occupation = marketData[soc];
+  const data = occupation?.national;
+
+  if (!data) {
+    clearMarketData();
+    return;
+  }
+
+  document.getElementById("employment").value = data.employment ?? "";
+  document.getElementById("growth").value = data.projectedGrowth ?? "";
+  document.getElementById("educationReq").value = data.education ?? "";
+  document.getElementById("experienceReq").value = data.experience ?? "";
+  document.getElementById("salary").value = data.medianSalary ?? "";
+  document.getElementById("openings").value = data.annualOpenings ?? "";
+  document.getElementById("training").value = data.training ?? "";
+
+  const skillScore = data.skillScore ?? 5;
+  document.getElementById("demand").value = skillScore;
+  document.getElementById("demandValue").textContent = skillScore.toFixed(2) + "/10";
+}
+
+document.getElementById("sector").addEventListener("change", populateOccupations);
+document.getElementById("position").addEventListener("change", updateMarket);
+
+function updateMarketEditing() {
+  const allowEditing = document.getElementById("editMarket").checked;
+  ["employment", "growth", "educationReq", "experienceReq", "salary", "openings", "training"].forEach(id => {
+    const field = document.getElementById(id);
+    if (field) field.disabled = !allowEditing;
+  });
+}
+
+document.getElementById("editMarket").addEventListener("change", updateMarketEditing);
+
+// Enrollment Checkbox Toggling Logic
+const enrollCheckbox = document.getElementById("currentlyEnrolled");
+const degreeSeekingSelect = document.getElementById("degreeSeeking");
+const currentEduSelect = document.getElementById("currentEdu");
+
+function updateEnrollmentState() {
+  const enrollCheckbox = document.getElementById("currentlyEnrolled");
+  const degreeSeekingSelect = document.getElementById("degreeSeeking");
+  const currentEduSelect = document.getElementById("currentEdu");
+  const currentGpaSelect = document.getElementById("current_gpa");
+  const fieldStudyInput = document.getElementById("fieldStudy");
+
+  if (!enrollCheckbox.checked) {
+    // Set default values for when unchecked
+    degreeSeekingSelect.value = "6"; 
+    currentEduSelect.value = "Not currently enrolled";
+    currentGpaSelect.value = "na";
+    fieldStudyInput.value = ""; // Clear out text
+    
+    // Disable them
+    degreeSeekingSelect.disabled = true;
+    currentEduSelect.disabled = true;
+    currentGpaSelect.disabled = true;
+    
+    // Disable and add placeholder to the textbox
+    fieldStudyInput.disabled = true;
+    fieldStudyInput.placeholder = "Not currently enrolled";
+  } else {
+    // Re-enable them when checked
+    degreeSeekingSelect.disabled = false;
+    currentEduSelect.disabled = false;
+    currentGpaSelect.disabled = false;
+    
+    // Re-enable and restore original placeholder for the textbox
+    fieldStudyInput.disabled = false;
+    fieldStudyInput.placeholder = "e.g., Psychology";
+  }
+}
+
+// Attach event listener and run on page load
+document.getElementById("currentlyEnrolled").addEventListener("change", updateEnrollmentState);
+updateEnrollmentState(); // Initial check on load
+
+// Dynamic Work Experience Fields Generator
+function updateJobFields() {
+  const count = parseInt(document.getElementById("numJobs").value) || 0;
+  const container = document.getElementById("jobDetailsContainer");
+  container.innerHTML = "";
+
+  if (count === 0) return;
+
+  let html = `<label style="margin-bottom:6px; display:block;">Relevant Job Entries</label>`;
+  for (let i = 1; i <= count; i++) {
+    html += `
+      <div style="background:#f8fafb; border:1px solid #dce4eb; border-radius:8px; padding:14px; margin-bottom:12px;">
+        <strong style="font-size:12px; color:var(--navy); display:block; margin-bottom:10px;">Job Entry #${i}</strong>
+        <div class="grid" style="grid-template-columns: 1fr 1fr; gap: 10px;">
+          <div class="field">
+            <label for="jobPos_${i}">Position / Title</label>
+            <input id="jobPos_${i}" type="text" placeholder="e.g., Journalist">
+          </div>
+          <div class="field">
+            <label for="jobComp_${i}">Company / Organization</label>
+            <input id="jobComp_${i}" type="text" placeholder="e.g., The Daily Planet">
+          </div>
+          <div class="field">
+            <label for="jobLoc_${i}">Location</label>
+            <input id="jobLoc_${i}" type="text" placeholder="e.g., Metropolis, IL">
+          </div>
+          <div class="field">
+            <label for ="hours_${i}">Hours per week</label>
+            <input id="hours_${i}" type="number" min="0" max="168" step="1" placeholder="e.g., 40">
+          </div>
+          <div class="field">
+            <label for="jobStart_${i}">Approximate Start Date (month/year)</label>
+            <input id="jobStart_${i}" type="month">
+          </div>
+          <div class="field">
+            <label for="jobEnd_${i}">Approximate End Date (month/year)</label>
+            <input id="jobEnd_${i}" type="month">
+          </div>
+        </div>
+      </div>
+    `;
+  }
+  container.innerHTML = html;
+}
+
+document.getElementById("numJobs").addEventListener("change", updateJobFields);
+updateJobFields(); // Initial render
+
+// Dynamic Work Experience Fields Generator
+function updateInternshipFields() {
+  const count = parseInt(document.getElementById("numInternships").value) || 0;
+  const container = document.getElementById("internshipDetailsContainer");
+  container.innerHTML = "";
+
+  if (count === 0) return;
+
+  let html = `<label style="margin-bottom:6px; display:block;">Relevant Internship Entries</label>`;
+  for (let i = 1; i <= count; i++) {
+    html += `
+      <div style="background:#f8fafb; border:1px solid #dce4eb; border-radius:8px; padding:14px; margin-bottom:12px;">
+        <strong style="font-size:12px; color:var(--navy); display:block; margin-bottom:10px;">Internship Entry #${i}</strong>
+        <div class="grid" style="grid-template-columns: 1fr 1fr; gap: 10px;">
+          <div class="field">
+            <label for="internshipPos_${i}">Position / Title</label>
+            <input id="internshipPos_${i}" type="text" placeholder="e.g., Research Assistant">
+          </div>
+          <div class="field">
+            <label for="internshipComp_${i}">Company / Organization</label>
+            <input id="internshipComp_${i}" type="text" placeholder="e.g., University Lab">
+          </div>
+          <div class="field">
+            <label for="internshipLoc_${i}">Location</label>
+            <input id="internshipLoc_${i}" type="text" placeholder="e.g., Boston, MA">
+          </div>
+          <div class="field">
+            <label for ="hours_${i}">Hours per week</label>
+            <input id="hours_${i}" type="number" min="0" max="168" step="1" placeholder="e.g., 40">
+          </div>
+          <div class="field">
+            <label for="internshipStart_${i}">Approximate Start Date (month/year)</label>
+            <input id="internshipStart_${i}" type="month">
+          </div>
+          <div class="field">
+            <label for="internshipEnd_${i}">Approximate End Date (month/year)</label>
+            <input id="internshipEnd_${i}" type="month">
+          </div>
+        </div>
+      </div>
+    `;
+  }
+  container.innerHTML = html;
+}
+
+document.getElementById("numInternships").addEventListener("change", updateInternshipFields);
+updateInternshipFields(); // Initial render
+
+// Dynamic Work Experience Fields Generator
+function updateCertificationFields() {
+  const count = parseInt(document.getElementById("numCertifications").value) || 0;
+  const container = document.getElementById("certificationDetailsContainer");
+  container.innerHTML = "";
+
+  if (count === 0) return;
+
+  let html = `<label style="margin-bottom:6px; display:block;">Relevant Certifications</label>`;
+  for (let i = 1; i <= count; i++) {
+    html += `
+      <div style="background:#f8fafb; border:1px solid #dce4eb; border-radius:8px; padding:14px; margin-bottom:12px;">
+        <strong style="font-size:12px; color:var(--navy); display:block; margin-bottom:10px;">Certification Entry #${i}</strong>
+        <div class="grid" style="grid-template-columns: 1fr 1fr; gap: 10px;">
+          <div class="field">
+            <label for="certificationName_${i}">Certification Name</label>
+            <input id="certificationName_${i}" type="text" placeholder="e.g., Certified Public Accountant">
+          </div>
+          <div class="field">
+            <label for="certificationOrg_${i}">Issuing Organization</label>
+            <input id="certificationOrg_${i}" type="text" placeholder="e.g., American Institute of Certified Public Accountants">
+          </div>
+          <div class="field">
+            <label for="certificationDate_${i}">Issue Date</label>
+            <input id="certificationDate_${i}" type="month">
+          </div>
+          <div class="field">
+            <label for="certificationExpiry_${i}">Expiration Date (if applicable)</label>
+            <input id="certificationExpiry_${i}" type="month">
+          </div>
+        </div>
+      </div>
+    `;
+  }
+  container.innerHTML = html;
+}
+document.getElementById("numCertifications").addEventListener("change", updateCertificationFields);
+updateCertificationFields(); // Initial render
+
+// Dynamic Work Experience Fields Generator
+function updateLeadershipFields() {
+  const count = parseInt(document.getElementById("numLeadership").value) || 0;
+  const container = document.getElementById("leadershipDetailsContainer");
+  container.innerHTML = "";
+
+  if (count === 0) return;
+
+  let html = `<label style="margin-bottom:6px; display:block;">Relevant Leadership Experience</label>`;
+  for (let i = 1; i <= count; i++) {
+    html += `
+      <div style="background:#f8fafb; border:1px solid #dce4eb; border-radius:8px; padding:14px; margin-bottom:12px;">
+        <strong style="font-size:12px; color:var(--navy); display:block; margin-bottom:10px;">Leadership Entry #${i}</strong>
+        <div class="grid" style="grid-template-columns: 1fr 1fr; gap: 10px;">
+          <div class="field">
+            <label for="leadershipTitle_${i}">Role Title</label>
+            <input id="leadershipTitle_${i}" type="text" placeholder="e.g., President, Student Council">
+          </div>
+          <div class="field">
+            <label for="leadershipOrg_${i}">Organization</label>
+            <input id="leadershipOrg_${i}" type="text" placeholder="e.g., ABC Corporation">
+          </div>
+          <div class="field">
+            <label for="leadershipDate_${i}">Approximate Start Date (month/year)</label>
+            <input id="leadershipDate_${i}" type="month">
+          </div>
+          <div class="field">
+            <label for="leadershipExpiry_${i}">Approximate End Date (month/year)</label>
+            <input id="leadershipExpiry_${i}" type="month">
+          </div>
+          <div class="field" style="grid-column: span 2;">
+            <label for="leadershipDesc_${i}">Description of Role</label>
+            <textarea id="leadershipDesc_${i}" rows="3" placeholder="e.g., Led a team of 10 members and managed quarterly budgets..." style="resize: vertical; width: 100%;"></textarea>
+          </div>
+        </div>
+      </div>
+    `;
+  }
+  container.innerHTML = html;
+}
+document.getElementById("numLeadership").addEventListener("change", updateLeadershipFields);
+updateLeadershipFields(); // Initial render
+
+// Dynamic Work Experience Fields Generator
+function updateOrganizationalFields() {
+  const count = parseInt(document.getElementById("numOrganizational").value) || 0;
+  const container = document.getElementById("organizationalDetailsContainer");
+  container.innerHTML = "";
+
+  if (count === 0) return;
+
+  let html = `<label style="margin-bottom:6px; display:block;">Relevant Organizational Memberships</label>`;
+  for (let i = 1; i <= count; i++) {
+    html += `
+      <div style="background:#f8fafb; border:1px solid #dce4eb; border-radius:8px; padding:14px; margin-bottom:12px;">
+        <strong style="font-size:12px; color:var(--navy); display:block; margin-bottom:10px;">Organizational Membership Entry #${i}</strong>
+        <div class="grid" style="grid-template-columns: 1fr 1fr; gap: 10px;"> 
+          <div class="field">
+            <label for="organizationalTitle_${i}">Organization Name</label>
+            <input id="organizationalTitle_${i}" type="text" placeholder="e.g., Alpha Omega">
+          </div>
+        </div>
+      </div>
+    `;
+  }
+  container.innerHTML = html;
+}
+document.getElementById("numOrganizational").addEventListener("change", updateOrganizationalFields);
+updateOrganizationalFields(); // Initial render
+
+// Dynamic Work Experience Fields Generator
+function updateServiceFields() {
+  const count = parseInt(document.getElementById("numService").value) || 0;
+  const container = document.getElementById("serviceDetailsContainer");
+  container.innerHTML = "";
+
+  if (count === 0) return;
+
+  let html = `<label style="margin-bottom:6px; display:block;">Relevant Service Experience</label>`;
+  for (let i = 1; i <= count; i++) {
+    html += `
+      <div style="background:#f8fafb; border:1px solid #dce4eb; border-radius:8px; padding:14px; margin-bottom:12px;">
+        <strong style="font-size:12px; color:var(--navy); display:block; margin-bottom:10px;">Service Experience Entry #${i}</strong>
+        <div class="grid" style="grid-template-columns: 1fr 1fr; gap: 10px;">
+          <div class="field">
+            <label for="serviceTitle_${i}">Organization Name</label>
+            <input id="serviceTitle_${i}" type="text" placeholder="e.g., Service USA">
+          </div>
+          <div class="field">
+            <label for="serviceRole_${i}">Role</label>
+            <input id="serviceRole_${i}" type="text" placeholder="e.g., Coordinator, Volunteer">
+          </div>
+          <div class="field">
+            <label for="serviceDate_${i}">Approximate Start Date (month/year)</label>
+            <input id="serviceDate_${i}" type="month">
+          </div>
+          <div class="field">
+            <label for="serviceExpiry_${i}">Approximate End Date (month/year)</label>
+            <input id="serviceExpiry_${i}" type="month">
+          </div>
+          <div class="field" style="grid-column: span 2;">
+            <label for="serviceDesc_${i}">Description of Experience</label>
+            <textarea id="serviceDesc_${i}" rows="3" placeholder="e.g., Built houses in Montana, Organized a community event" style="resize: vertical; width: 100%;"></textarea>
+            <hint style="font-size:11px; color:#91a0ad; margin-top:4px;">Provide a brief description of your volunteer or community service experience. Separate multiple points with semicolons.</hint>
+          </div>
+        </div>
+      </div>
+    `;
+  }
+  container.innerHTML = html;
+}
+document.getElementById("numService").addEventListener("change", updateServiceFields);
+updateServiceFields(); // Initial render
+
+
+loadData();
+updateMarketEditing();
+
+function goTo(step){
+  currentStep = step;
+  document.querySelectorAll('.page').forEach(p => p.classList.add('hidden'));
+  document.getElementById('results').classList.add('hidden');
+  if(step === 4){
+    document.getElementById('page4').classList.remove('hidden');
+  } else {
+    document.getElementById('page' + step).classList.remove('hidden');
+  }
+  document.querySelectorAll('.step').forEach(el => {
+    const n = Number(el.dataset.step);
+    el.classList.toggle('active', n === step);
+    el.classList.toggle('done', n < step);
+  });
+  window.scrollTo({top:0, behavior:'smooth'});
+}
+
+function applyCondition() {
+  const cond = document.getElementById('condition').value;
+  let a = Number(document.getElementById('participantScore').value),
+      b = Number(document.getElementById('comparisonScore').value);
+  if (cond === 'up' && a <= b) {
+    a = Math.min(99, b + 14);
+    document.getElementById('participantScore').value = a;
+  }
+  if (cond === 'down' && a >= b) {
+    a = Math.max(1, b - 14);
+    document.getElementById('participantScore').value = a;
+  }
+
+  // Refresh results immediately if the report is already visible
+  if (!document.getElementById('results').classList.contains('hidden')) {
+    showResults();
+  }
+  alert('Prototype settings applied.');
+}
+
+function calculate(){
+  goTo(4);
+  const messages = ['Evaluating professional qualifications...', 'Assessing employment-market characteristics...', 'Comparing profile to other profiles with similar position interests...', 'Preparing predictive outcome report...'];
+  let i = 0;
+  document.getElementById('processingText').textContent = messages[0];
+  const timer = setInterval(() => {
+    i++;
+    if(i < messages.length) document.getElementById('processingText').textContent = messages[i];
+  }, 1500); 
+  setTimeout(() => { clearInterval(timer); showResults(); }, 6000);
+}
+
+function showResults() {
+  document.querySelectorAll('.page').forEach(p => p.classList.add('hidden'));
+  document.getElementById('results').classList.remove('hidden');
+  currentStep = 4;
+
+  document.querySelectorAll('.step').forEach(el => {
+    const n = Number(el.dataset.step);
+    el.classList.toggle('active', n === 4);
+    el.classList.toggle('done', n < 4);
+  });
+
+  const you = Number(document.getElementById('participantScore').value) || 68;
+  const mean = Number(document.getElementById('distributionMean').value) || 55;
+  const sd = Number(document.getElementById('distributionSD').value) || 16;
+  const showComp = document.getElementById('showComparison').value === 'yes';
+
+  // Syncs #mainScore, #reportPosition, #yourMetric, #percentileMetric, and #marketGrowthMetric
+  updateResultsSummary();
+
+  // Render the right-skewed distribution chart
+  drawDistributionChart(mean, sd, you, showComp);
+}
+
+function formatOrdinal(n) {
+  const mod100 = n % 100;
+  if (mod100 >= 11 && mod100 <= 13) return `${n}th`;
+  switch (n % 10) {
+    case 1: return `${n}st`;
+    case 2: return `${n}nd`;
+    case 3: return `${n}rd`;
+    default: return `${n}th`;
+  }
+}
+
+function stdNormalPDF(z) {
+  return Math.exp(-0.5 * z * z) / Math.sqrt(2 * Math.PI);
+}
+
+function stdNormalCDF(z) {
+  const t = 1 / (1 + 0.2316419 * Math.abs(z));
+  const d = 0.3989423 * Math.exp((-z * z) / 2);
+  const prob = d * t * (0.3193815 + t * (-0.3565638 + t * (1.781478 + t * (-1.821256 + t * 1.330274))));
+  return z > 0 ? 1 - prob : prob;
+}
+
+// Right-skewed density bounded smoothly to [0, 100] so the right tail never clips
+function skewedDensity(score, mean, sd, alpha = 3.5) {
+  if (score <= 0 || score >= 100) return 0;
+
+  const delta = alpha / Math.sqrt(1 + alpha * alpha);
+  const scale = sd / Math.sqrt(1 - (2 * delta * delta) / Math.PI);
+  const location = mean - scale * delta * Math.sqrt(2 / Math.PI);
+
+  const z = (score - location) / scale;
+  const raw = (2 / scale) * stdNormalPDF(z) * stdNormalCDF(alpha * z);
+
+  // Smoothly tapers the upper tail to 0 as score approaches 100%
+  const rightTaper = Math.pow(1 - score / 100, 0.35);
+  return raw * rightTaper;
+}
+
+function updateResultsSummary() {
+  const score = parseFloat(document.getElementById('participantScore').value) || 68;
+  const mean = parseFloat(document.getElementById('distributionMean').value) || 55;
+  const sd = parseFloat(document.getElementById('distributionSD').value) || 16;
+  const growth = parseFloat(document.getElementById('growth').value) || 0;
+
+  let areaBelow = 0;
+  let totalArea = 0;
+  for (let x = 0; x <= 100; x += 0.5) {
+    const d = skewedDensity(x, mean, sd, 3.5);
+    totalArea += d;
+    if (x <= score) areaBelow += d;
+  }
+
+  const rawPct = Math.round((areaBelow / totalArea) * 100);
+  const clampedPct = Math.max(1, Math.min(99, rawPct));
+
+  document.getElementById('mainScore').textContent = `${score.toFixed(1)}%`;
+  document.getElementById('yourMetric').textContent = `${score.toFixed(1)}%`;
+  document.getElementById('percentileMetric').textContent = formatOrdinal(clampedPct);
+  document.getElementById('marketGrowthMetric').textContent = `${growth >= 0 ? '+' : ''}${growth.toFixed(1)}%`;
+
+  const posSelect = document.getElementById('position');
+  if (posSelect && posSelect.selectedIndex > 0) {
+    document.getElementById('reportPosition').textContent = posSelect.options[posSelect.selectedIndex].text;
+  }
+}
+
+function drawDistributionChart(mean, sd, userScore, showComp) {
+  const svg = document.getElementById('distributionChart');
+  svg.innerHTML = '';
+
+  const width = 680;
+  const height = 300;
+  const padX = 24;
+  const padTop = 26;
+  const padBottom = 34;
+  const graphWidth = width - padX * 2;
+  const graphHeight = height - padTop - padBottom;
+  const baseY = height - padBottom;
+  const skewAlpha = 3.5;
+
+  let points = [];
+  let maxVal = 0;
+
+  for (let xPx = padX; xPx <= width - padX; xPx += 2) {
+    const score = ((xPx - padX) / graphWidth) * 100;
+    const yVal = skewedDensity(score, mean, sd, skewAlpha);
+    if (yVal > maxVal) maxVal = yVal;
+    points.push({ x: xPx, yVal });
+  }
+
+  points.push({ x: width - padX, yVal: 0 });
+
+  const scaledPoints = points.map(p => ({
+    x: p.x,
+    y: baseY - (p.yVal / maxVal) * graphHeight
+  }));
+
+  // 1. Shaded area under the curve (no border stroke)
+  let areaD = `M ${padX} ${baseY} `;
+  scaledPoints.forEach(p => { areaD += `L ${p.x} ${p.y} `; });
+  areaD += `L ${width - padX} ${baseY} Z`;
+
+  const areaPath = document.createElementNS("http://www.w3.org/2000/svg", "path");
+  areaPath.setAttribute("d", areaD);
+  areaPath.setAttribute("fill", "#eaf1f6");
+  svg.appendChild(areaPath);
+
+  // 2. Open curve stroke along the top only
+  let lineD = `M ${scaledPoints[0].x} ${scaledPoints[0].y} `;
+  scaledPoints.slice(1).forEach(p => { lineD += `L ${p.x} ${p.y} `; });
+
+  const curvePath = document.createElementNS("http://www.w3.org/2000/svg", "path");
+  curvePath.setAttribute("d", lineD);
+  curvePath.setAttribute("fill", "none");
+  curvePath.setAttribute("stroke", "#547c9e");
+  curvePath.setAttribute("stroke-width", "3.5");
+  curvePath.setAttribute("stroke-linecap", "round");
+  curvePath.setAttribute("stroke-linejoin", "round");
+  svg.appendChild(curvePath);
+
+  // 3. Clean horizontal x-axis baseline & percentage labels
+  const axisLine = document.createElementNS("http://www.w3.org/2000/svg", "line");
+  axisLine.setAttribute("x1", padX);
+  axisLine.setAttribute("y1", baseY);
+  axisLine.setAttribute("x2", width - padX);
+  axisLine.setAttribute("y2", baseY);
+  axisLine.setAttribute("stroke", "#cbd5e1");
+  axisLine.setAttribute("stroke-width", "2");
+  svg.appendChild(axisLine);
+
+  [0, 25, 50, 75, 100].forEach(pct => {
+    const xTick = padX + (pct / 100) * graphWidth;
+    const label = document.createElementNS("http://www.w3.org/2000/svg", "text");
+    label.setAttribute("x", xTick);
+    label.setAttribute("y", baseY + 20);
+    label.setAttribute("text-anchor", "middle");
+    label.setAttribute("font-size", "11");
+    label.setAttribute("fill", "#82909d");
+    label.textContent = `${pct}%`;
+    svg.appendChild(label);
+  });
+
+  // 4. User placement marker
+  function drawMarker(score, color) {
+    if (score < 0 || score > 100) return;
+    const xPx = padX + (score / 100) * graphWidth;
+    const yVal = skewedDensity(score, mean, sd, skewAlpha);
+    const yPx = baseY - (yVal / maxVal) * graphHeight;
+
+    const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
+    line.setAttribute("x1", xPx);
+    line.setAttribute("y1", yPx);
+    line.setAttribute("x2", xPx);
+    line.setAttribute("y2", baseY);
+    line.setAttribute("stroke", color);
+    line.setAttribute("stroke-width", "4");
+    svg.appendChild(line);
+
+    const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+    circle.setAttribute("cx", xPx);
+    circle.setAttribute("cy", yPx);
+    circle.setAttribute("r", "9.5");
+    circle.setAttribute("fill", color);
+    circle.setAttribute("stroke", "#fff");
+    circle.setAttribute("stroke-width", "3.5");
+    svg.appendChild(circle);
+  }
+
+  drawMarker(userScore, "#23856d");
+}
+function printReport() {
+  const getSelectText = (id) => {
+    const el = document.getElementById(id);
+    return el && el.selectedIndex >= 0 ? el.options[el.selectedIndex].text : 'N/A';
+  };
+  const getVal = (id) => document.getElementById(id)?.value || 'None provided';
+
+  const allSkillInputs = document.querySelectorAll('#page2 input#skills');
+  const relevantSkills = allSkillInputs[0]?.value || 'None provided';
+  const otherInfo = allSkillInputs[1]?.value || 'None provided';
+
+  const summaryHTML = `
+    <p><strong>Target Position:</strong> ${getSelectText('position')} (${getSelectText('careerLevel')}) — ${getVal('location')}</p>
+    <p><strong>Highest Completed Degree:</strong> ${getSelectText('degree')} (GPA: ${getSelectText('past_gpa')})</p>
+    <p><strong>Currently Enrolled:</strong> ${document.getElementById('currentlyEnrolled').checked ? `Yes (${getSelectText('degreeSeeking')}, ${getSelectText('currentEdu')} in ${getVal('fieldStudy')})` : 'No'}</p>
+    <p><strong>Relevant Work Experience:</strong> ${getVal('years')} years (${getSelectText('numJobs')} jobs, ${getSelectText('numInternships')} internships)</p>
+    <p><strong>Certifications / Training:</strong> ${getSelectText('numCertifications')}</p>
+    <p><strong>Relevant Skills:</strong> ${relevantSkills}</p>
+    <p><strong>Other Information:</strong> ${otherInfo}</p>
+    <p><strong>Leadership & Activities:</strong> ${getSelectText('numLeadership')} leadership roles, ${getSelectText('numOrganizational')} memberships, ${getSelectText('numService')} volunteer roles</p>
+  `;
+
+  document.getElementById('printProfileContent').innerHTML = summaryHTML;
+  window.print();
+}
+</script>
+</body>
+</html>
